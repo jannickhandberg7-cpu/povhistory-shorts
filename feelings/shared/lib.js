@@ -1,5 +1,5 @@
 const W=1080,H=1920,GOLD='#FFC861',INK='#0b0c14',WHITE='#F6F4EE',PAR='#CDD3E6',LINE='#e9e7e0';
-const cv=document.getElementById('c'),MAIN=cv.getContext('2d');let x=MAIN;const POOL=[];let depth=0;
+const cv=document.getElementById('c'),MAIN=cv.getContext('2d');let x=MAIN;let HEAD='ears';const POOL=[];let depth=0;
 const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),lerp=(a,b,k)=>a+(b-a)*k;
 const ease=k=>{k=cl(k);return k*k*(3-2*k)},P=(t,a,d)=>ease((t-a)/d);
 const pop=k=>{k=cl(k);return k===0?0:1+2.2*Math.pow(k-1,3)+1.2*Math.pow(k-1,2)};
@@ -27,13 +27,17 @@ function ch(cx,cy,h,o={}){const u=h/100,c=o.c||WHITE,T=o.t||0,br=o.still?0:Math.
   x.beginPath();x.moveTo(s*10,-18-bob);x.lineTo(lx,-5+ly);st(INK,18);x.beginPath();x.moveTo(s*10,-18-bob);x.lineTo(lx,-5+ly);st(c,13)}
  x.translate(0,-bob);
  if(o.armsBack)o.armsBack(c);
+ const top=-100-br;const h0=o.head||(o.parent?'spikes':HEAD);
+ if(h0==='ears')for(const s of[-1,1]){x.beginPath();x.arc(s*17,top+7,8.5,0,7);st(INK,5);fl(c);x.beginPath();x.arc(s*17.5,top+6.5,4,0,7);fl('rgba(255,176,90,.6)')}
+ if(h0==='bun'){x.beginPath();x.arc(0,top-4,9,0,7);st(INK,5);fl(c)}
  // body
- const top=-100-br,bw=29+(o.fat||0);x.beginPath();x.moveTo(-23,top+24);x.bezierCurveTo(-23,top-7,23,top-7,23,top+24);
+ const bw=29+(o.fat||0);x.beginPath();x.moveTo(-23,top+24);x.bezierCurveTo(-23,top-7,23,top-7,23,top+24);
  x.bezierCurveTo(23,-60,bw,-42,bw,-20);x.quadraticCurveTo(bw,-11,bw-9,-11);x.lineTo(-bw+9,-11);x.quadraticCurveTo(-bw,-11,-bw,-20);x.bezierCurveTo(-bw,-42,-23,-60,-23,top+24);x.closePath();
  st(INK,5);fl(c);
- // tuft
- if(o.tuft!==false&&!o.parent){x.beginPath();x.moveTo(0,top+1);x.quadraticCurveTo(-3,top-10,6,top-12);st(c,4)}
- if(o.parent){for(const k of[-9,0,9]){x.beginPath();x.moveTo(k,top+2+Math.abs(k)*.25);x.lineTo(k+4,top-5+Math.abs(k)*.3);st(c,4)}}
+ // head shape: ears (main character), tuft, spikes, bun or none
+ const hd=o.head||(o.parent?'spikes':HEAD);
+ if(hd==='tuft'&&o.tuft!==false){x.beginPath();x.moveTo(0,top+1);x.quadraticCurveTo(-3,top-10,6,top-12);st(c,4)}
+ if(hd==='spikes'){for(const k of[-9,0,9]){x.beginPath();x.moveTo(k,top+2+Math.abs(k)*.25);x.lineTo(k+4,top-5+Math.abs(k)*.3);st(c,4)}}
  // heart light
  const g=o.glow===undefined?.7:o.glow;x.save();x.globalCompositeOperation='source-atop';x.restore();
  if(g>0){glow(0,-36,26,g*.95,'255,176,60');x.beginPath();x.arc(0,-36,4.6,0,7);fl(`rgba(255,190,80,${g})`)}
