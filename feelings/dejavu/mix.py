@@ -6,9 +6,7 @@ I=[];F=[];lab=[]
 def add(f,at,vol,chain=""):
     i=len(I);I.append(f);F.append(f"[{i}]{chain}aresample=48000,aformat=channel_layouts=stereo,volume={vol},adelay={int(at*1000)}:all=1[a{i}]");return f"[a{i}]"
 voice=[add(f"audio/l{i:02}.mp3",l["s"],1) for i,l in enumerate(L)]
-fx=[add("audio/spoon.mp3",w(2,"hits")+.13,.45),add("audio/rewind.mp3",w(3,"know")-.25,.3),add("audio/spoon.mp3",w(3,"suddenly")-.2,.12),
- add("audio/alarm.mp3",w(5,"i")-.1,.3),add("audio/zap.mp3",w(6,"current")-.3,.3),add("audio/alarm.mp3",w(6,"current")+.35,.35),add("audio/alarm.mp3",w(7,"switch"),.25),
- add("audio/paper.mp3",L[8]["s"],.35),add("audio/rewind.mp3",L[12]["s"]-.35,.25)]
+fx=[]  # voice only, no sound effects
 # music=False leaves room for a sound added inside the YouTube app
 def mix(music,out):
     global I,F

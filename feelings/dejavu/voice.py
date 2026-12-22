@@ -1,6 +1,6 @@
 import json,base64,urllib.request,sys
 from concurrent.futures import ThreadPoolExecutor
-V="nPczCjzI2devNBz1zQrb"
+V="3IiMCW5qjo1cwfL6MO6Q"
 # (text, pause after in seconds)
 L=[("You've seen this video before.",.55),
 ("No. You haven't. But for a second, you weren't sure.",.6),
@@ -17,7 +17,7 @@ L=[("You've seen this video before.",.55),
 ("And if this feels familiar,",.35)]
 def gen(i):
     b={"text":L[i][0],"model_id":"eleven_multilingual_v2","seed":7,
-       "voice_settings":{"stability":.5,"similarity_boost":.8,"style":.15,"speed":.97},
+       "voice_settings":{"stability":.5,"similarity_boost":.8,"style":.15,"speed":1.05},
        "previous_text":" ".join(l[0] for l in L[max(0,i-2):i]),"next_text":L[i+1][0] if i+1<len(L) else ""}
     r=urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{V}/with-timestamps?output_format=mp3_44100_128",json.dumps(b).encode(),{"Content-Type":"application/json"})
     d=json.load(urllib.request.urlopen(r,timeout=100))
