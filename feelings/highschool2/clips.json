@@ -1,1 +1,1 @@
-{"f_school": 100, "f_bus": 100, "f_hall": 100, "f_cheer": 110, "f_run": 115, "f_field": 110, "f_truck": 130, "f_dance": 100}
+{"f_exit": 60, "f_front": 45, "f_gym": 45, "f_buses": 45, "f_lastbell": 60, "f_lockers": 45, "f_crowd": 60, "f_cheerfar": 45, "f_cheer": 45, "f_section": 60, "f_tower": 45, "f_night": 45, "f_car": 45, "f_street": 45, "f_grad": 75, "f_lunch": 45}
