@@ -105,15 +105,11 @@ function build(){const K={l1:0,sp:0};const k0=w(2,'you\'re')-.25,la=w(2,'laughs'
  if(t>me){L([[500,790],[380,985]],GR,5);pill('MEMORY: QUIET',345,1010,{line:1,c:GR,sz:36,k:pop((t-me)/.3)})}
  if(t>co){L([[690,610],[770,405]],AM,5);pill(t>cf?'CONFLICT':'ACTIVE',770,390,{c:AM,sz:44,k:pop((t-(t>cf?cf:co))/.3)})}
  pill('LAB STUDY',250,250,{line:1,sz:32,k:pop((t-S(9)-.1)/.3)})}},
-{s:S(10)-.3,f(t){const a=w(10,"we've")-.2,c=w(10,'no')-.2;bigHead(t,()=>{const m1=t>a&&t<c&&Math.sin(t*17)>0,m2=t>c&&Math.sin(t*15)>0;bell(540,420,.62,t>a&&t<c,t);
-  hum(380,980,350,{t,look:.9,eyes:'wide',mouth:m1?'laugh':'o',brow:-1,rh:t>a?[24,-74+Math.sin(t*12)*5]:undefined,lean:t>a?.08:0});hum(710,980,350,{t,flip:1,c:'#C9C9D0',ph:1,look:.9,mouth:m2?'o':'flat',brow:-1.4,rh:t>c?[22,-60+Math.sin(t*11)*5]:undefined});
-  rr(745,800,70,92,5);fl(BK);st(WH,5)});
- say('We’ve been here!',330,560,{c:AM,d:40,k:pop((t-a)/.3)});say('No, we haven’t.',760,470,{d:-50,k:pop((t-c)/.3)})}},
-{s:S(11)-.3,f(t){const ca=w(11,'catching')-.2;floor();const k=P(t,ca,.5);glow(540,560,560,.38*k,'255,190,70');
+{s:S(10)-.3,f(t){const ca=w(10,'catching')-.2;floor();const k=P(t,ca,.5);glow(540,560,560,.38*k,'255,190,70');
  hum(540,G,640,{t,look:0,eyes:k>.6?'closed':'open',mouth:k>.4?'smile':'flat',brow:k?0:1,rh:k>0?[lerp(11,10,k),lerp(-39,-97,k)]:undefined});
- if(t<ca){pill('memory glitch?',540,430,{line:1,sz:50,k:pop((t-S(11)-.6)/.3)});const g=w(11,'glitch')+.35;if(t>g)L([[310,430],[310+460*P(t,g,.3),430]],'#FF5A4F',10)}
+ if(t<ca){pill('memory glitch?',540,430,{line:1,sz:50,k:pop((t-S(10)-.6)/.3)});const g=w(10,'glitch')+.35;if(t>g)L([[310,430],[310+460*P(t,g,.3),430]],'#FF5A4F',10)}
  else tr(540,400,pop((t-ca-.1)/.35),0,()=>{x.beginPath();x.arc(0,0,92,0,7);fl(AM);L([[-40,4],[-10,34],[44,-30]],BK,20)})}},
-{s:S(12)-.25,f(t){droste(t,((t-TL.dur)*DZ%1+1)%1)}}];}
+{s:S(11)-.25,f(t){droste(t,((t-TL.dur)*DZ%1+1)%1)}}];}
 function captions(t){for(const l of TL.lines){if(t<l.s-.05||t>l.e+.25)continue;
  if(!l.ch){l.ch=[];let c=[];l.words.forEach((q,i)=>{c.push(q);const n=l.words[i+1],len=c.map(z=>z.w).join(' ').length;if(/[.,!?:]$/.test(q.w)||c.length>=4||!n||len+n.w.length>18){l.ch.push(c);c=[]}})}
  let c=l.ch[0];for(const q of l.ch)if(t>=q[0].s-.06)c=q;x.font=`700 70px ${F}`;const sp=20,ws=c.map(q=>x.measureText(q.w).width),tot=ws.reduce((a,b)=>a+b,0)+sp*(c.length-1);let px=540-tot/2;
