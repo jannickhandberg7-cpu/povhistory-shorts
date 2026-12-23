@@ -1,17 +1,10 @@
-# Real clips in the high school video
+# High school video: how the pictures were made
 
-| Clip | Source | Licence |
-|---|---|---|
-| Yellow school buses, hallway with lockers | *Reducing School Bus Idling* (2004), US Environmental Protection Agency, archive.org `gov.epa.420-v-04-001` | US government work, public domain |
-| Cheer stunt in the gym, crowd in red | *BHS Pep Rally 11-23-22*, Belmont Media Center, archive.org `snafuinfinitynews-now_112322-pep-rally` | CC0 |
-| Cheerleaders at the stadium | *High School Football Game of the Week 2007*, City of Chesapeake, archive.org `CityofChesapeake…2007Week1Quarter1` | CC BY 3.0, **must be credited in the YouTube description** |
-| Football under the lights, helmet, field goal | Mixkit clips 42561, 42545, 2266 | Mixkit Free License |
-
-Clips are cropped, colour graded and shortened. Everything inside the brain is drawn in code (`brain.py`, `scenes.js`).
-
-Text for the YouTube description:
-
-> Cheerleader clip: "High School Football Game of the Week 2007" by City of Chesapeake, CC BY 3.0 (creativecommons.org/licenses/by/3.0), cropped and recoloured.
+- The eight high school pictures (`art/film/*.jpg`) and the maple leaves (`art/leaf*.png`) are AI pictures made for this video with ElevenLabs image generation. They show no real people or places.
+- `art/film/*_depth.png` are depth maps made with Depth Anything V2 Small. `stills.py` uses them to move the camera into the pictures and writes the frames to `img/`.
+- Everything inside the brain is drawn in code (`brain.py`, `scenes.js`).
+- YouTube asks for the "altered or synthetic content" label on realistic scenes made with AI, so it should be ticked when the video is uploaded.
+- An earlier version used real archive clips. It is in the git history.
 
 ## Science behind the script
 - A memory's sights, sounds and feelings are held in different areas and tied together by the hippocampus: https://pmc.ncbi.nlm.nih.gov/articles/PMC4506995/

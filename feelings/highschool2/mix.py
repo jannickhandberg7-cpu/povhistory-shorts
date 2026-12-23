@@ -22,5 +22,5 @@ def mix(music,out):
     subprocess.run(["ffmpeg","-v","error","-y","-i",V,"-i","audio/raw.wav","-map","0:v","-map","1:a","-af",f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']},aresample=48000","-c:v","copy","-c:a","aac","-b:a","192k","-movflags","+faststart",out],check=True)
     I,F=I0,F0
 V=sys.argv[1]+"/../an_video.mp4"
-subprocess.run(["ffmpeg","-v","error","-y","-framerate","30","-i",sys.argv[1]+"/%05d.jpg","-c:v","libx264","-preset","medium","-crf","20","-maxrate","6500k","-bufsize","13000k","-pix_fmt","yuv420p",V],check=True)
+subprocess.run(["ffmpeg","-v","error","-y","-framerate","30","-i",sys.argv[1]+"/%05d.jpg","-c:v","libx264","-preset","fast","-crf","20","-maxrate","6500k","-bufsize","13000k","-pix_fmt","yuv420p",V],check=True)
 mix(False,sys.argv[2]+"_no_music.mp4")  # the song is added outside the repo
