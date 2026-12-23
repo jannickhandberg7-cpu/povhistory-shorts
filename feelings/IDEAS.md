@@ -1,0 +1,33 @@
+# Hvad virker, og næste idéer (23. december 2026)
+
+## Tal fra de 10 TikToks (aflæst på optagelserne)
+
+| Video | Stil | Likes | Kommentarer | Gemt | Delt |
+|---|---|---|---|---|---|
+| Dit barn var lige ved at tage opvasken | enkle hvide figurer | 844.947 | 2.004 | 102.532 | 82.387 |
+| Sonder (Every feeling you can't name) | enkel tegning | 723.085 | 1.341 | 87.268 | 27.798 |
+| Folk der bliver sent oppe | enkel hvid figur | 678.263 | 13.073 | 141.411 | 60.639 |
+| Hvis blå er din yndlingsfarve | enkel figur | 665.572 | 9.607 | 104.953 | 81.905 |
+| Hjernen lige før du dør | mørk, effekter | 197.240 | 1.664 | 25.759 | 8.499 |
+| Natugler dør tidligere | mørk, neon | 153.212 | 3.358 | 21.257 | 17.076 |
+| 1 million satellitter | rum, effekter | 118.424 | 2.571 | 11.364 | 9.450 |
+| Minder i dit DNA | mørk, neon | 74.197 | 908 | 13.560 | 7.492 |
+| Kvante-udødelighed | mørk, neon | 42.545 | 949 | 6.646 | 3.779 |
+| Din bedste dag er allerede sket | mørk, neon | 19.815 | 101 | 1.656 | 547 |
+
+Gennemsnit: de fire enkle 727.967 likes, de seks mørke 100.906. Kun 10 videoer, og visninger kan ikke ses, så det er et tegn og ikke et bevis.
+
+## Idéer og kilder
+
+1. Cringe-minder om natten. Karaoke-forsøg, 30 personer: https://neurosciencenews.com/night-embarrassment-21039/ , spotlight-effekten: https://pubmed.ncbi.nlm.nih.gov/10707330/
+2. Skænderier i hovedet. Imagined interactions: https://repository.lsu.edu/cmst_pubs/104 (ordet "jouska" er opfundet af John Koenig)
+3. Jamais vu, det modsatte af déjà vu. https://gwern.net/doc/psychology/neuroscience/memory/2020-moulin.pdf
+4. Folk kan bedre lide dig, end du tror. https://pubmed.ncbi.nlm.nih.gov/30183512/
+5. Trangen til at klemme noget nuttet. https://pmc.ncbi.nlm.nih.gov/articles/PMC6288201
+6. Telefonen der ikke vibrerede. https://en.wikipedia.org/wiki/Phantom_vibration_syndrome (tal spænder fra 29,6 til 89 %)
+7. Rykket når du falder i søvn. https://www.sleepfoundation.org/sleep-topics/hypnic-jerks (årsagen er ikke sikker)
+8. Tomme steder, kenopsia. https://en.wikipedia.org/wiki/Liminal_space_(aesthetic)
+9. Derfor føltes sommeren længere som barn. https://www.livescience.com/health/neuroscience/new-study-reveals-why-time-seems-to-move-faster-the-older-we-get (kun en mulig forklaring)
+10. Gik ind i et rum og glemte hvorfor. Omstridt, en gentagelse i 2021 fandt ikke samme effekt: https://pmc.ncbi.nlm.nih.gov/articles/PMC7938580
+
+Undgå: trangen til at hoppe (tæt på selvmord), "du dør tidligere"-skræmmevideoer, og personlighed ud fra yndlingsfarve som "videnskab".
