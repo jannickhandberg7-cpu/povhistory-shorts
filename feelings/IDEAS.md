@@ -41,3 +41,8 @@ Undgå: trangen til at hoppe (tæt på selvmord), "du dør tidligere"-skræmmevi
 5. Stemmen i dit hoved. https://journals.sagepub.com/doi/abs/10.1177/09567976241243004 (omstridt om nogen helt mangler den)
 
 Stil, der er sagt ja til: sort baggrund, roligt, én ting ad gangen (se `parents/`).
+
+## Følelser med et navn (kan blive flere videoer som `names/`)
+
+Brugt: kenopsia, opia, jamais vu, staircase wit, exulansis, anemoia, déjà vu.
+Ikke brugt: rubatosis (dit eget hjerteslag), monachopsis (at føle sig lidt forkert på den), chrysalism (tryg inde i tordenvejr), énouement (at kende svaret, men ikke kunne sige det til sit gamle jeg), jouska (samtaler i hovedet). Alle fem er fra The Dictionary of Obscure Sorrows; forklaringer er ikke tjekket endnu.
