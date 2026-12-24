@@ -68,3 +68,17 @@ Følelser med navn (som sonder, begge ord af John Koenig):
 Vilde ting om hjernen og kroppen (som minder i DNA):
 9. "A part of you may still live inside your mom." Celler fra barnet kan blive i moren. Mandligt DNA hos 37 af 59 kvinder: https://www.livescience.com/23490-fetal-dna-mom-brain.html
 10. "Your favorite memory isn't what really happened." Lille forsøg, 12 personer: https://news.northwestern.edu/stories/2012/09/your-memory-is-like-the-telephone-game
+
+## Tal fra Mindworks og nye idéer (24. december 2026, kl. 11:28)
+
+Forældre (1.342) og "You were awake" (1.319) ligger øverst, så high school (1.173), stirre på ordet (843) og déjà vu (663). De fire fra natten har 0-21.
+De fem øverste titler taler direkte til seeren ("You ...", "Stare at ..."). De fire nederste forklarer ("Why ...", "When ..."). De blev også lagt op hver time om natten, så titlen er kun en mulig grund.
+
+1. "You slept best in the back seat". Vuggende seng gav hurtigere og dybere søvn, 18 voksne: https://www.sciencedaily.com/releases/2019/01/190124110844.htm
+2. "Your parents remember you. You don't." Babyhjerner kan gemme minder fra cirka 1 år: https://news.yale.edu/2025/03/20/why-dont-we-remember-being-baby-new-study-provides-clues (ukendt, om de stadig findes hos voksne)
+3. "The last time you all played outside, nobody knew." Den sidste chokolade smagte bedst, når man vidste, det var den sidste, 52 studerende: https://www.psychologicalscience.org/news/releases/what-kind-of-chocolate-is-best-the-last-you-taste-says-a-new-study.html
+4. "Your brain tuned out your mom at 13." Fremmede stemmer blev mere spændende, mors stemme forsvandt ikke: https://med.stanford.edu/news/all-news/2022/04/teenager-brain-mother-voice.html
+5. "Your dog may cry when you come home." Mere tårevæske ved gensyn med ejeren, ikke med andre kendte: https://pubmed.ncbi.nlm.nih.gov/35998592/ (andre forskere kan være uenige, tjek før manuskript)
+6. "You can't smell your own home." https://www.mentalfloss.com/science/biology/science-explains-why-you-cant-smell-your-own-house
+7. "You'll know them longer than anyone." Søskende er for mange det længste forhold: https://www.apa.org/monitor/2022/03/feature-sibling-relationships
+8. "You still know every song from when you were 14." 470 voksne, toppen lå omkring 14 år: https://dro.dur.ac.uk/32107
