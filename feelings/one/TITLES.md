@@ -58,3 +58,4 @@ Not posted yet, the channel owner decides when.
 
 What the two tools said about the first cut: vidIQ gave 47 of 100 and guessed 486 to 3,492 views in a week (opening a bit slow, title hard to read). Higgsfield gave the first 16 seconds 44 of 100, the hook 25 and holding attention 98.
 Changed after that: shorter opening, darker sky behind a bigger title, a new shot of mom waiting outside the school, a new shot of the door closing, and captions that no longer drop out.
+Higgsfield tested the new opening too: 44 of 100 again, hook 23, holding attention 100. So the changes did not move its score. vidIQ has not seen the new version (no credits left).
