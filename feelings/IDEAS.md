@@ -86,3 +86,16 @@ De fem øverste titler taler direkte til seeren ("You ...", "Stare at ..."). De 
 ## Hvad ejeren af kanalen vil have mere af (24. december 2026)
 
 Familie og forældre, med mere forklaring af, hvorfor hjernen gør det, og hvorfor man tænker sådan. Første video i den stil: `one/fifteen_again`. Næste gode emne: hvorfor man holder op med at høre efter, hvad ens mor siger, når man er cirka 13 (hjernen skifter til nye stemmer, skal tjekkes først).
+
+## Fire regler fra en anden kanal (24. december 2026)
+
+Kilde: https://www.youtube.com/watch?v=twPFzwcJNhY ("unswipeable", en Shorts-kanal uden ansigt). Fra cirka 1.200 til 261.000 visninger på 22 timer. Kun én kanal og 16 videoer, så det er erfaring og ikke bevis.
+
+1. Første billede er selve det, der går galt. Ikke øjeblikket før.
+2. Første linje handler om seeren og sætter dem ind i situationen.
+3. Hver sætning har sit eget billede, hvor noget bevæger sig. Sætninger, der kun forklarer, slettes. Intet spørgsmål eller "send den til" til sidst (det kostede dem 15 procentpoint).
+4. Ét fast emne for hele kanalen: ting, folk selv har prøvet.
+
+To tal i YouTube Studio: hvor mange der bliver (deres hit havde 79 %, de døde 63 %) og gennemsnitligt set procent (over 79 % gik godt).
+
+Vores videoer med en slutning, der bør klippes: opia, staircase_wit, say_color, fifteen_again, moms_cells, back_seat.
