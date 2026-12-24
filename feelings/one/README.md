@@ -56,3 +56,12 @@ An optional `pauses.json` in a video folder makes the pause after a line longer.
 - The word and its usual explanation. How exact the translation is, is debated, so the video says "often explained like this": https://en.wikipedia.org/wiki/Mamihlapinatapai
 - Own silence is explained by fear of rejection, the other person's by lack of interest: https://doi.org/10.1177/0265407596134001
 - Rejection and physical pain light up some of the same areas: https://pubmed.ncbi.nlm.nih.gov/21444827/ . A later study found different patterns inside those areas: https://www.nature.com/ncomms/2014/141117/ncomms6380/full/ncomms6380.html
+
+**back_seat**
+- 18 adults slept a whole night on a slowly rocking bed and a whole night on a still one. With rocking they reached sleep faster, had more deep sleep and fewer awakenings, and their slow brain waves followed the movement: https://pubmed.ncbi.nlm.nih.gov/30686735/ and https://www.sciencedaily.com/releases/2019/01/190124110844.htm
+- The study used a bed, not a car, so the video says "may know". The part about someone else watching the road is a thought ("maybe"), not a result from the study.
+- The two lines in the sleep drawing only show the idea, not measured numbers.
+
+**first_years**
+- Awake babies looked at pictures in a brain scanner. From around one year old, activity in the hippocampus was linked to recognising the picture later: https://pubmed.ncbi.nlm.nih.gov/40112047/ and https://news.yale.edu/2025/03/20/why-dont-we-remember-being-baby-new-study-provides-clues
+- The memories were only tested over a few minutes. Nobody knows if they last, so the video says "may have been made" and "nobody knows".

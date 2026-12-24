@@ -25,3 +25,12 @@ Approved by the channel owner. Posted and scheduled through Taisly.
 `moms_cells` is scheduled on Mindworks for 24 Dec 2026, 18:00 Danish time. The other three are not posted yet, the channel owner decides when.
 
 `highschool_drawn` (new opening, in `../highschool3/`): "Why do you miss a high school you never went to? 🏈", scheduled for 25 Dec 2026, 18:00 Danish time.
+
+## Third batch (the two favourites from the idea list)
+
+| Video | Title |
+|---|---|
+| back_seat | You slept best in the back seat 🚗 |
+| first_years | Your parents remember a version of you that you don't 🥺 |
+
+Not posted yet, the channel owner decides when.
