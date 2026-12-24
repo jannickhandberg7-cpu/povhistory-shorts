@@ -1,10 +1,12 @@
 # One feeling per video
 
-Five shorts (40 to 46 seconds) that each explain one feeling: kenopsia, opia, jamais vu, staircase wit, exulansis.
+Shorts (39 to 46 seconds) that each explain one thing. First batch, five feelings: kenopsia, opia, jamais vu, staircase wit, exulansis.
+Second batch, four different kinds to see what works: `moms_cells` (surprising fact), `wrong_name` (funny), `yawn` (challenge), `the_look` (love).
 They replace the list video in `../names/`, which was too short to explain anything properly.
 
 Build one: in its folder run `python3 ../voice.py 7`, `python3 ../trim.py`, `python3 ../timeline.py`,
 `node ../../shared/render.js full <frames folder>`, `python3 ../mix.py <frames folder> ../../../<name>`.
+An optional `pauses.json` in a video folder makes the pause after a line longer.
 `quiet.js` holds the shared drawing code, `<name>/scenes.js` the scenes.
 
 - All pictures and movement are drawn in code. No AI pictures.
@@ -34,3 +36,23 @@ Build one: in its folder run `python3 ../voice.py 7`, `python3 ../trim.py`, `pyt
 **exulansis** (word by John Koenig)
 - Groups of four, one saw the better video and felt left out afterwards: https://www.psychologicalscience.org/news/releases/sharing-our-epic-moments-may-leave-us-feeling-left-out.html
 - Putting feelings into words lowered the reaction of the amygdala: https://pubmed.ncbi.nlm.nih.gov/17576282/
+
+**moms_cells**
+- Male DNA in the blood of 6 of 8 mothers of sons, one of them 27 years after birth: https://pubmed.ncbi.nlm.nih.gov/8570620/
+- Male DNA in the brain of 37 of 59 women, most likely from a pregnancy (their pregnancy history was mostly unknown): https://www.livescience.com/23490-fetal-dna-mom-brain.html
+- In mice with a heart injury, fetal cells moved to the heart and some became heart cells: https://pmc.ncbi.nlm.nih.gov/articles/PMC3365532
+- A later mouse study suggests the cells may not help the heart, so the video does not say that they heal: https://pmc.ncbi.nlm.nih.gov/articles/PMC11350564
+- The mother's cells in the child: https://livescience.com/health/genetics/cells-from-your-mother-likely-infiltrated-your-brain-in-the-womb-and-they-could-survive-for-decades-study-reveals
+
+**wrong_name**
+- More than 1,700 people in five surveys, names swapped within the same group, dogs but not cats, also common among students: https://today.duke.edu/2016/04/misnaming-study
+
+**yawn**
+- Being told to hold a yawn in made the urge stronger, and the motor cortex was linked to how easily people catch yawns (36 adults): https://eprints.nottingham.ac.uk/44492
+- Spread most between family, then friends, then acquaintances, and least between strangers: https://pmc.ncbi.nlm.nih.gov/articles/PMC3233580
+- The number of yawning figures in the video only shows the order, not measured numbers.
+
+**the_look**
+- The word and its usual explanation. How exact the translation is, is debated, so the video says "often explained like this": https://en.wikipedia.org/wiki/Mamihlapinatapai
+- Own silence is explained by fear of rejection, the other person's by lack of interest: https://doi.org/10.1177/0265407596134001
+- Rejection and physical pain light up some of the same areas: https://pubmed.ncbi.nlm.nih.gov/21444827/ . A later study found different patterns inside those areas: https://www.nature.com/ncomms/2014/141117/ncomms6380/full/ncomms6380.html
