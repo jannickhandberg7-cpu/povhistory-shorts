@@ -48,3 +48,23 @@ Listevideoen i `names/` blev fravalgt: der skal være tid til at forklare hver f
 
 Brugt: kenopsia, opia, jamais vu, staircase wit, exulansis, anemoia, déjà vu.
 Ikke brugt: rubatosis (dit eget hjerteslag), monachopsis (at føle sig lidt forkert på den), chrysalism (tryg inde i tordenvejr), énouement (at kende svaret, men ikke kunne sige det til sit gamle jeg), jouska (samtaler i hovedet). Alle fem er fra The Dictionary of Obscure Sorrows; forklaringer er ikke tjekket endnu.
+
+## 10 idéer som de videoer, der blev sendt (24. december 2026)
+
+Hverdagsting (som "do the dishes" og "oppe for sent"):
+1. "You're not lazy. You're avoiding a feeling." Udskydelse handler om følelser: https://eprints.whiterose.ac.uk/id/eprint/91793/
+2. "You were doing fine. Until someone watched." Publikum hjælper ved det lette og gør det svære sværere: https://en.wikipedia.org/wiki/Social_facilitation
+3. "Why does the way home always feel shorter?" Op til 22 %: https://www.npr.org/2011/09/05/140159009/why-the-trip-home-seems-to-go-by-faster
+
+"Hvis du ..." (som den blå yndlingsfarve):
+4. "If you talk to yourself when you're alone ..." Ting blev fundet lidt hurtigere (50-100 ms), hvis man sagde ordet højt: https://www.livescience.com/19849-talk-improves-thinking.html
+5. "If you keep rewatching the same show ..." Kun afsnit, man havde set før, gav ny energi: https://www.buffalo.edu/news/releases/2012/09/13646.html
+6. "If one song always gives you chills ..." Dopamin før og under kuldegysningen, 8 personer i scanner: https://www.sciencedaily.com/releases/2011/01/110112111117.htm
+
+Følelser med navn (som sonder, begge ord af John Koenig):
+7. Énouement: du ved, hvordan det gik, men kan ikke sige det til dit gamle jeg.
+8. Rubatosis: du lægger pludselig mærke til dit eget hjerteslag. Forklaringen mangler en kilde.
+
+Vilde ting om hjernen og kroppen (som minder i DNA):
+9. "A part of you may still live inside your mom." Celler fra barnet kan blive i moren. Mandligt DNA hos 37 af 59 kvinder: https://www.livescience.com/23490-fetal-dna-mom-brain.html
+10. "Your favorite memory isn't what really happened." Lille forsøg, 12 personer: https://news.northwestern.edu/stories/2012/09/your-memory-is-like-the-telephone-game
