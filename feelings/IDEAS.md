@@ -31,3 +31,13 @@ Gennemsnit: de fire enkle 727.967 likes, de seks mørke 100.906. Kun 10 videoer,
 10. Gik ind i et rum og glemte hvorfor. Omstridt, en gentagelse i 2021 fandt ikke samme effekt: https://pmc.ncbi.nlm.nih.gov/articles/PMC7938580
 
 Undgå: trangen til at hoppe (tæt på selvmord), "du dør tidligere"-skræmmevideoer, og personlighed ud fra yndlingsfarve som "videnskab".
+
+## Idéer om en selv (24. december 2026)
+
+1. Dit fremtidige jeg er en fremmed for hjernen. https://pmc.ncbi.nlm.nih.gov/articles/PMC2656877
+2. Én dårlig kommentar vejer tungere end ti gode. https://journals.sagepub.com/doi/10.1207/S15327957PSPR0504_2 (gælder ikke altid)
+3. Du kender ikke dit eget ansigt, spejl mod foto. https://pmc.ncbi.nlm.nih.gov/articles/PMC3153757 (71 % foretrak spejlbilledet, kun 38 voksne)
+4. Den stemme, du hører, hører ingen andre. https://www.scientificamerican.com/article/why-does-my-voice-sound-different/
+5. Stemmen i dit hoved. https://journals.sagepub.com/doi/abs/10.1177/09567976241243004 (omstridt om nogen helt mangler den)
+
+Stil, der er sagt ja til: sort baggrund, roligt, én ting ad gangen (se `parents/`).
