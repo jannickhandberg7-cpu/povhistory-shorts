@@ -40,3 +40,21 @@ Not posted yet, the channel owner decides when.
 | fifteen_again | You turn 15 again at your parents' house 🏠 |
 
 `fifteen_again` was published on Mindworks on 24 Dec 2026 at 14:13 Danish time.
+
+## The film with AI pictures (Higgsfield)
+
+| Video | Title |
+|---|---|
+| how_was_school | Why you always said "fine" to your mom 🥺 |
+
+Description for YouTube:
+
+> "How was school?" "Fine." There may be a reason your brain made you do that. 🧠
+> Send this to your mom, or ask her how her day was.
+> The film and the voice are made with AI. The study is real (Abrams et al., Journal of Neuroscience, 2022).
+> #shorts #mom #psychology #family #brainfacts
+
+Not posted yet, the channel owner decides when.
+
+What the two tools said about the first cut: vidIQ gave 47 of 100 and guessed 486 to 3,492 views in a week (opening a bit slow, title hard to read). Higgsfield gave the first 16 seconds 44 of 100, the hook 25 and holding attention 98.
+Changed after that: shorter opening, darker sky behind a bigger title, a new shot of mom waiting outside the school, a new shot of the door closing, and captions that no longer drop out.

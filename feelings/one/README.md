@@ -72,3 +72,27 @@ An optional `pauses.json` in a video folder makes the pause after a line longer.
 - Acting like a teenager at your parents' house is described by psychologists as falling back into old roles, and the parents can do it too: https://salon.com/2021/12/01/do-you-feel-like-a-sullen-teen-again-when-you-visit-your-parents-for-the-holidays-youre-not-alone
 - Nobody has measured this exact thing at people's homes. The video uses the habit studies to explain it, so it says "can" and "maybe".
 - How full the buckets are only shows the idea, not measured numbers.
+
+**how_was_school** (the only film made with AI pictures)
+- Children were played their mother's voice and strangers' voices in a brain scanner. In the younger ones the reward center reacted more to the mother's voice, in the older teenagers more to new voices: https://pubmed.ncbi.nlm.nih.gov/35483917/
+- The change was seen between 13 and 14. Teenagers still recognised their mother's voice almost every time, and the researchers link it to becoming independent: https://med.stanford.edu/news/all-news/2022/04/teenager-brain-mother-voice.html
+- The study measured voices, not why teenagers answer "fine". That link is our own, so the video says "they think" about the reason.
+- How the brain lights up in the video only shows the idea, it is not a real scan.
+
+How it was made: still pictures and clips with Higgsfield (seedream_5_5 and magi_2), all people are invented. The two spoken lines in the car and the line on the phone come from the clips, the narrator is the same ElevenLabs voice as always.
+`how_was_school/film.json` is the cut list, `film.py` cuts the clips to the narration, `caps.js` draws the captions, `brain.py` and `flip.py` light up the brain picture in code. The clips are not in git. To download them again, use the Higgsfield job ids:
+
+| Clip | Shows | Job id |
+|---|---|---|
+| v01 | car, "How was school?" "Fine." | 12efc18a-aaf7-4b34-a85d-8e087ccc32d5 |
+| v02 | the boy, 6, tells everything | f45d2167-5db5-4ba5-861b-f8f785f72c1b |
+| v03 | brain scanner | db06baf1-ef45-40dc-8513-1528c77dfde7 |
+| v06 | friends | cef608d3-0e85-4f04-9aae-be28d28e83ae |
+| v07 | leaving home | 3fd526f4-c0f6-4575-a373-0e0055e32688 |
+| v08 | mom at the table | e3d827d8-4f47-4e82-b644-40cdff1b5eac |
+| v09 | grown up, calls mom | 3f749eb0-f2ff-42ce-b184-d539d078088b |
+| v10 | mom laughs on the phone | 0d1a1832-ce7b-4fd0-9bdf-91901a7c74a2 |
+| v11 | the door closes | acff8c62-ffd2-4ffd-b613-d50453101932 |
+| v12 | mom waits outside the school | 887b0570-8281-4db9-bc67-0058708d5eac |
+| k20 | gold brain (picture) | fc95fcbd-7885-4e92-8965-17c4100631d0 |
+| c05 | blue brain (picture) | 3920a1a7-6fe8-407e-99af-7e0c5e8a7c9f |
