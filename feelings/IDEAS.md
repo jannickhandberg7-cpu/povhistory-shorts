@@ -82,3 +82,7 @@ De fem øverste titler taler direkte til seeren ("You ...", "Stare at ..."). De 
 6. "You can't smell your own home." https://www.mentalfloss.com/science/biology/science-explains-why-you-cant-smell-your-own-house
 7. "You'll know them longer than anyone." Søskende er for mange det længste forhold: https://www.apa.org/monitor/2022/03/feature-sibling-relationships
 8. "You still know every song from when you were 14." 470 voksne, toppen lå omkring 14 år: https://dro.dur.ac.uk/32107
+
+## Hvad ejeren af kanalen vil have mere af (24. december 2026)
+
+Familie og forældre, med mere forklaring af, hvorfor hjernen gør det, og hvorfor man tænker sådan. Første video i den stil: `one/fifteen_again`. Næste gode emne: hvorfor man holder op med at høre efter, hvad ens mor siger, når man er cirka 13 (hjernen skifter til nye stemmer, skal tjekkes først).

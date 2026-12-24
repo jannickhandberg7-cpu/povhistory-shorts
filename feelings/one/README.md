@@ -65,3 +65,10 @@ An optional `pauses.json` in a video folder makes the pause after a line longer.
 **first_years**
 - Awake babies looked at pictures in a brain scanner. From around one year old, activity in the hippocampus was linked to recognising the picture later: https://pubmed.ncbi.nlm.nih.gov/40112047/ and https://news.yale.edu/2025/03/20/why-dont-we-remember-being-baby-new-study-provides-clues
 - The memories were only tested over a few minutes. Nobody knows if they last, so the video says "may have been made" and "nobody knows".
+
+**fifteen_again**
+- People at a cinema got fresh or week-old popcorn. Those who usually ate popcorn there ate about the same amount of both. In a meeting room the taste mattered: https://pubmed.ncbi.nlm.nih.gov/21859902/ and https://today.usc.edu/habit-makes-bad-food-too-easy-to-swallow/
+- In rats, the brain pattern of a learned habit went away and came back quickly when the reward returned. The researchers think the right cues can switch old habits back on: https://news.mit.edu/2005/habit and https://mcgovern.mit.edu/wp-content/uploads/2019/01/nature04053.pdf
+- Acting like a teenager at your parents' house is described by psychologists as falling back into old roles, and the parents can do it too: https://salon.com/2021/12/01/do-you-feel-like-a-sullen-teen-again-when-you-visit-your-parents-for-the-holidays-youre-not-alone
+- Nobody has measured this exact thing at people's homes. The video uses the habit studies to explain it, so it says "can" and "maybe".
+- How full the buckets are only shows the idea, not measured numbers.
