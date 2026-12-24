@@ -73,7 +73,7 @@ An optional `pauses.json` in a video folder makes the pause after a line longer.
 - Nobody has measured this exact thing at people's homes. The video uses the habit studies to explain it, so it says "can" and "maybe".
 - How full the buckets are only shows the idea, not measured numbers.
 
-**how_was_school** (the only film made with AI pictures)
+**how_was_school** (the only film made with AI pictures, dropped by the channel owner, not to be posted)
 - Children were played their mother's voice and strangers' voices in a brain scanner. In the younger ones the reward center reacted more to the mother's voice, in the older teenagers more to new voices: https://pubmed.ncbi.nlm.nih.gov/35483917/
 - The change was seen between 13 and 14. Teenagers still recognised their mother's voice almost every time, and the researchers link it to becoming independent: https://med.stanford.edu/news/all-news/2022/04/teenager-brain-mother-voice.html
 - The study measured voices, not why teenagers answer "fine". That link is our own, so the video says "they think" about the reason.
@@ -96,3 +96,14 @@ How it was made: still pictures and clips with Higgsfield (seedream_5_5 and magi
 | v12 | mom waits outside the school | 887b0570-8281-4db9-bc67-0058708d5eac |
 | k20 | gold brain (picture) | fc95fcbd-7885-4e92-8965-17c4100631d0 |
 | c05 | blue brain (picture) | 3920a1a7-6fe8-407e-99af-7e0c5e8a7c9f |
+
+**the_dot** (the viewer stares at a dot and the family around it fades away)
+- The effect is Troxler fading: still, soft shapes with little contrast in the edge of the view fade when the eyes rest on one spot. It is stronger further from that spot: https://en.wikipedia.org/wiki/Troxler%27s_fading and https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3962462/
+- Researchers still discuss how much happens in the eye and how much in the brain. The video says "your brain" to keep it simple. It does not work for everybody.
+- For the effect to be real, the picture has to stand completely still from 3.5 to 13.8 seconds. Only the ring around the dot moves, and there are no captions while the viewer stares. Blur, contrast and distance are set in `SO` and `PO` in `scenes.js`.
+- You stop smelling your own home: https://www.mentalfloss.com/science/biology/science-explains-why-you-cant-smell-your-own-house
+- Getting used to the good things at home is described by brain researcher Tali Sharot: https://www.npr.org/2024/06/26/g-s1-4136/stuck-in-a-rut-how-to-appreciate-your-life-again-according-to-science . The link between the dot and the people at home is our own thought, so the video says "may".
+
+**read_this** (the viewer reads two lines in their mom's voice, the lines are never spoken)
+- Reading what somebody says, silently, gives more activity in the voice areas of the brain than reading about it (16 people in a scanner): https://www.gla.ac.uk/news/archiveofnews/2011/july/headline_205282_en.html and https://eprints.gla.ac.uk/56648
+- Babies a few days old prefer their mother's voice, and babies react to it before birth in one study, but not in every study: https://pubmed.ncbi.nlm.nih.gov/12741744/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3858412 . So the video says "probably".

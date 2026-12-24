@@ -54,8 +54,42 @@ Description for YouTube:
 > The film and the voice are made with AI. The study is real (Abrams et al., Journal of Neuroscience, 2022).
 > #shorts #mom #psychology #family #brainfacts
 
-Not posted yet, the channel owner decides when.
+**Dropped by the channel owner on 24 Dec 2026 (realistic AI pictures are not wanted). Do not post it.**
 
 What the two tools said about the first cut: vidIQ gave 47 of 100 and guessed 486 to 3,492 views in a week (opening a bit slow, title hard to read). Higgsfield gave the first 16 seconds 44 of 100, the hook 25 and holding attention 98.
 Changed after that: shorter opening, darker sky behind a bigger title, a new shot of mom waiting outside the school, a new shot of the door closing, and captions that no longer drop out.
 Higgsfield tested the new opening too: 44 of 100 again, hook 23, holding attention 100. So the changes did not move its score. vidIQ has not seen the new version (no credits left).
+
+## The drawn videos tested with Higgsfield's score
+
+Higgsfield's free "virality predictor" was used on the first 16 seconds of old and new videos. It guesses how the brain reacts, it does not promise views.
+
+| Video (first 16 s, no music) | Total | Hook | Viral |
+|---|---|---|---|
+| the_dot, final picture | 58 | 42 | 60 |
+| the_dot, final picture with the song | 56 | 40 | 60 |
+| the_dot, lighter blue background | 57 | 41 | 61 |
+| the_dot, family moves in the opening | 53 | 35 | 57 |
+| parents | 47 | 31 | 46 |
+| home | 47 | 26 | 51 |
+| jamais_vu | 47 | 27 | 50 |
+| read_this | 45 | 26 | 48 |
+| yawn | 44 | 26 | 46 |
+| how_was_school | 44 | 23 | 48 |
+
+What we learned: faces and speech pull the score up, a calm opening beats a moving one, and the almost black background did best. The numbers are scaled inside each video, so small differences mean little.
+vidIQ has not judged `the_dot` (no credits left on 24 Dec).
+
+| Video | Title |
+|---|---|
+| the_dot | Stare at the dot until they disappear 👁️ |
+| read_this | Read this in your mom's voice 🥺 |
+
+Description for `the_dot`:
+
+> Stare at the dot. Who disappeared first? 👁️
+> Didn't work? Hold the phone closer and try again. It works for most people, not for everyone.
+> It's called Troxler fading. Voice made with AI.
+> #shorts #opticalillusion #family #psychology #brainfacts
+
+`read_this` is finished but held back: lower score than `the_dot`.
