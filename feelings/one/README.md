@@ -97,6 +97,18 @@ How it was made: still pictures and clips with Higgsfield (seedream_5_5 and magi
 | k20 | gold brain (picture) | fc95fcbd-7885-4e92-8965-17c4100631d0 |
 | c05 | blue brain (picture) | 3920a1a7-6fe8-407e-99af-7e0c5e8a7c9f |
 
+**angry_face** (one angry face among twelve, and why you learned to read your parents)
+
+- We often find an angry face faster than a happy one, but the evidence is mixed and depends on the pictures used, so the voice only says the brain "keeps an eye out": https://link.springer.com/article/10.3758/s13414-020-01975-7 and https://pubmed.ncbi.nlm.nih.gov/16366743/
+- Babies tell emotional faces apart from about 5 to 7 months, long before they talk: https://pmc.ncbi.nlm.nih.gov/articles/PMC10043928
+- The step from there to dad's door and mom's "I'm fine" is our own point, not a study. People are drawn with `faces.js`.
+
+**say_color** (say the color, not the word, and then the word is MOM)
+
+- The Stroop effect: reading is so practised that it gets in the way of naming the color: https://pmc.ncbi.nlm.nih.gov/articles/PMC5732992
+- Words that matter to a person pull extra attention: https://en.wikipedia.org/wiki/Emotional_Stroop_test
+- "Probably one of the first you ever said" is an everyday guess, so the voice says "probably".
+
 **the_dot** (the viewer stares at a dot and the family around it fades away)
 - The effect is Troxler fading: still, soft shapes with little contrast in the edge of the view fade when the eyes rest on one spot. It is stronger further from that spot: https://en.wikipedia.org/wiki/Troxler%27s_fading and https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3962462/
 - Researchers still discuss how much happens in the eye and how much in the brain. The video says "your brain" to keep it simple. It does not work for everybody.

@@ -66,24 +66,45 @@ Higgsfield's free "virality predictor" was used on the first 16 seconds of old a
 
 | Video (first 16 s, no music) | Total | Hook | Viral |
 |---|---|---|---|
+| **an empty dark picture without any sound** | **61** | **50** | **60** |
+| a black screen with only the voice from the_dot | 58 | 43 | 56 |
 | the_dot, final picture | 58 | 42 | 60 |
 | the_dot, final picture with the song | 56 | 40 | 60 |
 | the_dot, lighter blue background | 57 | 41 | 61 |
 | the_dot, family moves in the opening | 53 | 35 | 57 |
+| say_color, test version | 50 | 32 | 53 |
 | parents | 47 | 31 | 46 |
 | home | 47 | 26 | 51 |
 | jamais_vu | 47 | 27 | 50 |
 | read_this | 45 | 26 | 48 |
 | yawn | 44 | 26 | 46 |
 | how_was_school | 44 | 23 | 48 |
+| angry_face, test version | 41 | 24 | 42 |
 
-What we learned: faces and speech pull the score up, a calm opening beats a moving one, and the almost black background did best. The numbers are scaled inside each video, so small differences mean little.
+**Do not steer after this score.** An empty, silent picture beat every video we made. The tool sets the scale from each video's own weakest and strongest moment, so a video with strong moments gets a lower number. Across 18 tests the score and the predicted brain response went in opposite directions (correlation -0.91). The hook number follows the first 4 seconds only and seems to stop at about 79, so "80 on everything" cannot be reached. An earlier note here said the_dot was best because of this score. That conclusion was wrong.
 vidIQ has not judged `the_dot` (no credits left on 24 Dec).
 
 | Video | Title |
 |---|---|
+| angry_face | You learned to read the room before you could read 🥺 |
+| say_color | Say the color. Not the word. 🧠 |
 | the_dot | Stare at the dot until they disappear 👁️ |
 | read_this | Read this in your mom's voice 🥺 |
+
+`angry_face` is planned for Mindworks on 24 Dec 2026 at about 22:00 Danish time (asked for by the channel owner). `say_color` and `the_dot` are finished and wait for a yes.
+
+Description for `angry_face`:
+
+> How fast did you find the angry face? 👀
+> Tag someone who always knows when something is wrong.
+> Voice made with AI.
+> #shorts #psychology #family #childhood #brainfacts
+
+Description for `say_color`:
+
+> Did you say the color, or did you read the word? 🧠
+> It's called the Stroop effect. Voice made with AI.
+> #shorts #psychology #mom #braintest #brainfacts
 
 Description for `the_dot`:
 
@@ -92,4 +113,4 @@ Description for `the_dot`:
 > It's called Troxler fading. Voice made with AI.
 > #shorts #opticalillusion #family #psychology #brainfacts
 
-`read_this` is finished but held back: lower score than `the_dot`.
+`read_this` is finished but held back as a spare.
