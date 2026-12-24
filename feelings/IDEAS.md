@@ -42,7 +42,9 @@ Undgå: trangen til at hoppe (tæt på selvmord), "du dør tidligere"-skræmmevi
 
 Stil, der er sagt ja til: sort baggrund, roligt, én ting ad gangen (se `parents/`).
 
-## Følelser med et navn (kan blive flere videoer som `names/`)
+## Følelser med et navn (én følelse pr. video, se `one/`)
+
+Listevideoen i `names/` blev fravalgt: der skal være tid til at forklare hver følelse ordentligt.
 
 Brugt: kenopsia, opia, jamais vu, staircase wit, exulansis, anemoia, déjà vu.
 Ikke brugt: rubatosis (dit eget hjerteslag), monachopsis (at føle sig lidt forkert på den), chrysalism (tryg inde i tordenvejr), énouement (at kende svaret, men ikke kunne sige det til sit gamle jeg), jouska (samtaler i hovedet). Alle fem er fra The Dictionary of Obscure Sorrows; forklaringer er ikke tjekket endnu.
