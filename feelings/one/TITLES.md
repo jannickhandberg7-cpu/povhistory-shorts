@@ -91,7 +91,7 @@ vidIQ has not judged `the_dot` (no credits left on 24 Dec).
 | the_dot | Stare at the dot until they disappear 👁️ |
 | read_this | Read this in your mom's voice 🥺 |
 
-`angry_face` is planned for Mindworks on 24 Dec 2026 at about 22:00 Danish time (asked for by the channel owner). `say_color` and `the_dot` are finished and wait for a yes.
+`angry_face` is planned for Mindworks on 24 Dec 2026 at about 22:00 Danish time (asked for by the channel owner). `say_color` was sent to Mindworks on 24 Dec 2026 at 17:57 Danish time. `the_dot` is finished and waits for a yes.
 
 Description for `angry_face`:
 
