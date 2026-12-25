@@ -1,4 +1,4 @@
-// render DIR first last > rgb24
+// render DIR first last rings > rgb24
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -7,11 +7,12 @@
 #define H 1920
 #define BW (W/4)
 #define BH (H/4)
-#define N 1000
+#define NM 4000
+static int N;
 #define NC 43
 static const float CX=540,CY=885,R=300,S=5.6f,QD=.021f,PI=3.14159265f;
 static float r_[H*W],a_[H*W],k_[H*W],sp_[H*W],buf[H*W][3],bl[2][BH*BW][3],tmp[BH*BW][3];
-static float pop[N],g[N+1][3],fr[4000][NC]; static unsigned char dig[112*640],out[H*W*3];
+static float pop[NM],g[NM+1][3],fr[4000][NC]; static unsigned char dig[112*640],out[H*W*3];
 static float cl(float x){return x<0?0:x>1?1:x;}
 static float wr(float x){x=fmodf(x+PI,2*PI);if(x<0)x+=2*PI;return x-PI;}
 static float hs(unsigned x){x^=x>>16;x*=0x7feb352dU;x^=x>>15;x*=0x846ca68bU;x^=x>>16;return (x&0xffffff)/16777216.f;}
@@ -22,7 +23,7 @@ static void box(float(*b)[3],int rad){ for(int p=0;p<3;p++){float k=1.f/(2*rad+1
  for(int y=0;y<BH;y++)for(int q=0;q<3;q++){float s=0;for(int i=-rad;i<=rad;i++)s+=(i>=0&&i<BW)?b[y*BW+i][q]:0;for(int x=0;x<BW;x++){tmp[y*BW+x][q]=s*k;if(x+rad+1<BW)s+=b[y*BW+x+rad+1][q];if(x-rad>=0)s-=b[y*BW+x-rad][q];}}
  for(int x=0;x<BW;x++)for(int q=0;q<3;q++){float s=0;for(int i=-rad;i<=rad;i++)s+=(i>=0&&i<BH)?tmp[i*BW+x][q]:0;for(int y=0;y<BH;y++){b[y*BW+x][q]=s*k;if(y+rad+1<BH)s+=tmp[(y+rad+1)*BW+x][q];if(y-rad>=0)s-=tmp[(y-rad)*BW+x][q];}}}}
 static void rd(const char*d,const char*n,void*p,size_t s){char f[600];snprintf(f,600,"%s/%s",d,n);FILE*h=fopen(f,"rb");if(!h||!fread(p,1,s,h))exit(1);fclose(h);}
-int main(int c,char**v){int f0=atoi(v[2]),f1=atoi(v[3]);rd(v[1],"rings.bin",g,sizeof g);rd(v[1],"frames.bin",fr,sizeof fr);rd(v[1],"pop.bin",pop,sizeof pop);rd(v[1],"digits.bin",dig,sizeof dig);
+int main(int c,char**v){N=atoi(v[4]);int f0=atoi(v[2]),f1=atoi(v[3]);rd(v[1],"rings.bin",g,(N+1)*sizeof g[0]);rd(v[1],"frames.bin",fr,f1*sizeof fr[0]);rd(v[1],"pop.bin",pop,N*sizeof pop[0]);rd(v[1],"digits.bin",dig,sizeof dig);
  for(int y=0;y<H;y++)for(int x=0;x<W;x++){int i=y*W+x;float dx=x+.5f-CX,dy=y+.5f-CY,r=sqrtf(dx*dx+dy*dy);r_[i]=r;a_[i]=atan2f(dy,dx);
   k_[i]=r<R?-1+ (r-R)*0:(-S+sqrtf(S*S+4*QD*(r-R)))/(2*QD);sp_[i]=r<R?S:sqrtf(S*S+4*QD*(r-R));}
  for(int F=f0;F<f1;F++){float*f=fr[F],t=f[0],pr=f[1],th=f[2],en=f[3],kk=f[4],age=f[5],ha=f[6],fin=f[7],fade=f[8],ca=f[10];
