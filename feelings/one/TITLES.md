@@ -1,6 +1,6 @@
 # Titles and descriptions (YouTube and TikTok)
 
-**Posting rule from the channel owner (25 December 2026): at most 2 videos a day on Mindworks, long and short together, counted in Danish time.** Check what is already published and scheduled that day before posting or scheduling anything.
+**Posting rule from the channel owner (25 December 2026): at most 2 videos a day on Mindworks, long and short together, counted in Danish time.** Check what is already published and scheduled that day before posting or scheduling anything. Nothing is planned after 25 December: the channel owner cancelled all planned videos, so every new video needs its own yes.
 
 Why: the first five Shorts have 993 to 2,369 views each. The four posted about an hour apart right after them got 2 to 29, and so did the ones after that. The cause is not proven (it may also be Christmas or the topics), but fewer videos give each one more room.
 
@@ -95,7 +95,7 @@ vidIQ has not judged `the_dot` (no credits left on 24 Dec).
 | the_dot | Stare at the dot until they disappear 👁️ |
 | read_this | Read this in your mom's voice 🥺 |
 
-`angry_face` is scheduled on Mindworks for 26 Dec 2026, 18:00 Danish time (moved from 24 Dec by the channel owner, because YouTube hardly shows the newest videos). `say_color` was sent to Mindworks on 24 Dec 2026 at 17:57 Danish time. `the_dot` is finished and waits for a yes.
+`angry_face` was scheduled on Mindworks for 26 Dec 2026, 18:00 Danish time. On 25 Dec the channel owner said to delete everything that is planned. It has to be deleted by hand in Taisly. Do not schedule it again without a new yes. `say_color` was sent to Mindworks on 24 Dec 2026 at 17:57 Danish time. `the_dot` is finished and waits for a yes.
 
 Description for `angry_face`:
 
