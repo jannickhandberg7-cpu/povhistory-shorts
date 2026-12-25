@@ -4,7 +4,7 @@ Real videos of 5 to 10 minutes for Mindworks, drawn in code in the same quiet, d
 
 ## 10 feelings (`ten_feelings/`, 7:08)
 
-Title: **10 Feelings You've Had But Never Knew the Name Of**. The text for YouTube, with chapters, is in `ten_feelings/description.txt`, the picture for the front is `ten_feelings/thumbnail.jpg`.
+Title: **10 Feelings You've Had But Never Knew the Name Of**. Published on Mindworks (YouTube) on 25 December 2026, asked for and approved by the channel owner. The text for YouTube, with chapters, is in `ten_feelings/description.txt`, the picture for the front is `ten_feelings/thumbnail.jpg`.
 
 How it is made, run from `ten_feelings/`:
 
