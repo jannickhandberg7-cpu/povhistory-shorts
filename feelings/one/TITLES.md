@@ -1,5 +1,9 @@
 # Titles and descriptions (YouTube and TikTok)
 
+**Posting rule from the channel owner (25 December 2026): at most 2 videos a day on Mindworks, long and short together, counted in Danish time.** Check what is already published and scheduled that day before posting or scheduling anything.
+
+Why: the first five Shorts have 993 to 2,369 views each. The four posted about an hour apart right after them got 2 to 29, and so did the ones after that. The cause is not proven (it may also be Christmas or the topics), but fewer videos give each one more room.
+
 | Video | Title |
 |---|---|
 | kenopsia | Why empty schools feel so wrong 🏫 |
