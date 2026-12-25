@@ -17,7 +17,7 @@ def spikes(n):
     return w+rng.uniform(-7,7,n)*D
 L[:]=HW+spikes(N+1); Q[:]=HW+spikes(N+1)
 bounces=[]                   # (time, angle)
-phase_start=0.; phi=2.4; gw=None; n0=0
+phase_start=0.; phi=C.get('phi',2.4); gw=None; n0=0
 gapw=phi+2.0                 # world gap centre of innermost ring at t=0
 for k,(a,b) in enumerate(RUNS):
     m=round((a-phase_start)/BEAT); g_T=gapw+theta(a)-theta(phase_start)
@@ -40,7 +40,7 @@ for k,(a,b) in enumerate(RUNS):
     x=(ids-n0)/cnt; tt=a+(ids-n0)/RATE
     slack=-off*(1-np.clip(x*4,0,1))+30*D*np.sin(2*np.pi*(x*(b-a)*.42)+k)*np.clip(x*4,0,1)
     last=k==len(RUNS)-1
-    n1=n0+cnt; sgn=1 if k%2 else -1
+    n1=n0+cnt; sgn=C['signs'][k] if 'signs' in C else 1 if k%2 else -1
     if not last:             # drift until the gap edge crosses the ball -> blocked
         e=np.clip((ids-(n1-22))/22,0,1); slack=slack*(1-e)+sgn*(HW-6*D)*e
     gc[ids]=ball+slack-theta(tt)
