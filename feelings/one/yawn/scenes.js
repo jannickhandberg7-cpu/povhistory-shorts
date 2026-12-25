@@ -1,9 +1,9 @@
 // Try not to yawn before this video is over.
 function build(){
- const Q={dare:T(0,'i'),hear:T(1,'just'),word:T(1,'yawn'),br:T(2,'your'),not:T(2,'notices'),part:T(2,'part'),mov:T(2,'moves'),cop:T(2,'wants'),when:T(3,'when'),hold:T(3,'hold'),urge:T(3,'the',1),str:T(3,'stronger'),real:T(4,'in'),fam:T(4,'family'),fri:T(4,'friends'),stg:T(4,'strangers'),may:T(5,'it'),show:T(5,'show'),see:T(6,'and'),yw:T(6,'yawn'),and:T(6,'and',1),did:T(6,'did')};
- SKIP=/^Yawn\.$/;const WM='243,200,130';
+ const Q={dare:T(0,'i'),hear:T(1,'just'),word:T(1,'yawn'),br:T(2,'your'),not:T(2,'notices'),part:T(2,'part'),mov:T(2,'moves'),cop:T(2,'wants'),when:T(3,'when'),hold:T(3,'hold'),urge:T(3,'the',1),str:T(3,'stronger'),real:T(4,'in'),fam:T(4,'family'),fri:T(4,'friends'),stg:T(4,'strangers'),may:T(5,'it'),show:T(5,'show'),did:T(6,'did')};
+ SKIP=/^(Yawn\.|Try not to|yawn,)$/;const WM='243,200,130';
  // the challenge: a quiet line at the top that runs out
- title=function(t){const k=cl(t/TL.dur),a=ease((t-.05)/.3)*(1-ease((t-TL.dur+.45)/.3));x.save();x.globalAlpha=.35+.65*a;if(t>TL.dur-.45)x.globalAlpha=a;num("don't yawn",540,300,66,'#fff');co('#23283a');rf(330,356,420,12,6);co(WAR[0]);rf(330,356,Math.max(12,420*(1-k)),12,6);x.restore()};
+ title=function(t){const k=cl(t/TL.dur),a=ease((t-.05)/.3)*(1-ease((t-TL.dur+.45)/.3));const u=ease((t-Q.dare+.1)/.45);x.save();if(u<1){x.save();x.globalAlpha=1-u;x.shadowColor='#000';x.shadowBlur=26;num('try not to',540,250,112,'#fff');num('yawn',540,372,150,WAR[0]);x.restore()}x.globalAlpha=u;num("don't yawn",540,300,66,'#fff');co('#23283a');rf(330,356,420,12,6);co(WAR[0]);rf(330,356,Math.max(12,420*(1-k)),12,6);x.restore()};
  // a face that can yawn. k = how far, o.open = eyes open, o.blind = blindfold, o.tight = lips pressed
  const face=(t,k,o={})=>{const j=k*58,z=o.z||1.62;x.save();x.translate(o.x||540,(o.y||770)-k*10);x.scale(z,z);const hp=()=>{x.beginPath();x.moveTo(0,-168);x.bezierCurveTo(98,-168,138,-96,132,-8);x.bezierCurveTo(129,62+j*.5,98,122+j,46,152+j);x.quadraticCurveTo(0,174+j,-46,152+j);x.bezierCurveTo(-98,122+j,-129,62+j*.5,-132,-8);x.bezierCurveTo(-138,-96,-98,-168,0,-168);x.closePath()};
    cel(()=>{rf(-50,90,100,170,20);x.beginPath();x.moveTo(-50,212);x.bezierCurveTo(-78,254,-260,262,-292,392);x.lineTo(-306,620);x.lineTo(306,620);x.lineTo(292,392);x.bezierCurveTo(260,262,78,254,50,212);x.closePath();x.fill()},FIG,{dx:8,dy:6,k:4});co('rgba(20,24,44,.5)');x.beginPath();x.moveTo(-50,128);x.lineTo(50,128);x.lineTo(50,190+j*.35);x.quadraticCurveTo(0,226+j*.5,-50,188+j*.35);x.closePath();x.fill();cel(()=>{hp();x.fill()},FIG,{dx:8,dy:6,k:4});
@@ -20,7 +20,7 @@ function build(){
  const YP={h:[-1.5,-89],s:[0,-69],p:[0,-43],a:[[-13,-55],[-14,-40]],b:[[17,-59],[14,-73]],l:[[-5.5,-22],[-6,-2]],r:[[5.5,-22],[6,-2]]};
  const ym=(X,Y,h,c,k,o={})=>{const p=mixP(o.p||POSE.stand,o.yp||YP,k),u=h/100,f=o.f||1,br=Math.sin((o.t||0)*1.8+(o.ph||0))*.35;man(X,Y,h,p,c,o);if(k>.05){const hx=X+p.h[0]*u*f,hy=Y+(p.h[1]+1.6+br)*u;co('#0a0c16');x.beginPath();x.ellipse(hx+1.6*u*f,hy+3.6*u,2.9*u*k,4.7*u*k,0,0,7);x.fill();x.lineWidth=.95*u;x.lineCap='round';x.strokeStyle=`rgba(10,12,22,${k})`;for(const q of[-2.4,5]){x.beginPath();x.moveTo(hx+(q-1.7)*u*f,hy-2.6*u);x.lineTo(hx+(q+1.7)*u*f,hy-2.6*u);x.stroke()}}};
  const Y=(t,a,d=1.7)=>ease((t-a)/.45)*(1-ease((t-a-d)/.4));
- const s0=t=>{const k=.1+.9*ease((t-.25)/2.7);bg(NAVY,1);glow(540,760,560,.1+.1*k,'150,172,236');face(t,k,{z:lerp(1.6,1.72,ease(t/3.6))})};
+ const s0=t=>{const k=.5+.5*ease((t+.1)/1.9);bg(NAVY,1);glow(540,760,560,.1+.1*k,'150,172,236');face(t,k,{z:lerp(1.78,1.95,ease(t/3.6)),y:860,f0:1190,f1:1430})};
  const s1=t=>{const b=ease((t-T(1,"don't")+.1)/.4),h=ease((t-Q.hear)/.3);bg(NAVY,.95);if(h>0)for(let i=0;i<4;i++){const p=((t*.75+i/4)%1);x.beginPath();x.arc(1010,740,60+(1-p)*0+p*250,Math.PI*.82,Math.PI*1.18);x.lineWidth=9;x.lineCap='round';x.strokeStyle=`rgba(243,217,164,${.8*h*Math.sin(Math.PI*p)})`;x.stroke()}face(t,.05+.28*ease((t-T(1,'enough')+.2)/.7),{blind:b,z:1.5})};
  // just the word
  const s2=t=>{const k=ease((t-Q.word)/.9),q=ease((t-Q.word-1.15)/.4);bg(NAVY,.7);glow(540,760,430,.22*k,WM);const o=(1-q);letters('yawn',540,760,250,'#fff',i=>i===1?{sx:1+.28*k*o,sy:1+1.05*k*o,c:WAR[0]}:{x:(i<1?-1:1)*26*k*o})};
@@ -37,7 +37,7 @@ function build(){
  // tired, or close
  const s10=t=>{const k=ease((t-S(5)-.2)/.6);bg(NAVY,.9);line();glow(790,560,210,.3,'200,212,250');co('#d5dbea');ci(790,560,58);co('#080c1c');ci(818,546,52);ym(480,GY,500,FIG,k,{t,yp:{...YP,a:[[-19,-74],[-20,-94]],b:[[19,-74],[20,-94]]}})};
  const s11=t=>{const k=ease((t-Q.may)/1.4),y=Y(t,Q.show,3);bg(BORD,.95);line();const a=lerp(340,452,k),b=lerp(740,628,k);glow(540,GY-260,360,.28*k,WM);ym(a,GY,450,FIG,y,{t});ym(b,GY,450,WAR,ease((t-Q.show-.35)/.45),{t,ph:2,f:-1});heart(a,450,k,t);heart(b,450,k,t,WM)};
- const s12=t=>{const f=ease((t-T(6,'send'))/1),k=ease((t-Q.see-.15)/.45);bg(BORD,.9);line();man(270,GY,430,POSE.text,FIG,{t,phone:1});ym(810,GY,440,WAR,k,{t,ph:2,f:-1,p:POSE.text,phone:k<.1});if(f>0&&k<1)at(1-k,()=>say(lerp(400,640,f),745-Math.sin(Math.PI*f)*120,.7*back(cl((t-T(6,'send'))/.25)),FIG,1,()=>{co('#12162a');pg([[-22,-36],[-22,36],[40,0]])}))};
  // and you?
- const s13=t=>{const k=ease((t-Q.did-.1)/1);bg(NAVY,1);face(t,.04+.96*k,{open:1});const f=ease((t-TL.dur+.38)/.33);if(f>0){x.fillStyle=`rgba(3,2,4,${f})`;x.fillRect(0,0,W,H)}};
- SC=[{s:0,f:s0},{s:S(1)-.12,f:s1},{s:Q.word-.12,f:s2},{s:S(2)-.12,f:s3},{s:Q.br-.1,f:s4},{s:Q.cop-.1,f:s5},{s:S(3)-.12,f:s6},{s:Q.when-.1,f:s7},{s:S(4)-.12,f:s8},{s:Q.real-.1,f:s9},{s:S(5)-.12,f:s10},{s:Q.may-.1,f:s11},{s:S(6)-.12,f:s12},{s:Q.and-.1,f:s13}]}
+ const s13=t=>{const k=ease((t-Q.did-.1)/1);bg(NAVY,1);face(t,.04+.96*k,{open:1,z:lerp(1.62,1.78,k),y:lerp(780,860,k)});};
+ const big=(f,z)=>t=>{x.save();x.translate(540,GY);x.scale(z,z);x.translate(-540,-GY);f(t);x.restore()};window.DIP=.45;
+ SC=[{s:0,f:s0},{s:S(1)-.12,f:s1},{s:Q.word-.12,f:s2},{s:S(2)-.12,f:big(s3,1.16)},{s:Q.br-.1,f:s4},{s:Q.cop-.1,f:big(s5,1.34)},{s:S(3)-.12,f:s6},{s:Q.when-.1,f:s7},{s:S(4)-.12,f:big(s8,1.32)},{s:Q.real-.1,f:s9},{s:S(5)-.12,f:big(s10,1.24)},{s:Q.may-.1,f:big(s11,1.38)},{s:S(6)-.12,f:s13}]}

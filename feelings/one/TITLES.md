@@ -114,3 +114,7 @@ Description for `the_dot`:
 > #shorts #opticalillusion #family #psychology #brainfacts
 
 `read_this` is finished but held back as a spare.
+
+## Asked for on 25 December: a Short with a score of at least 70
+
+`yawn` got a new cut (bigger face and headline from the first frame, bigger figures, no "send this" ending, 36.6 seconds instead of 39.3). vidIQ gave it 23 of 100 (about 1,100 views in a week, typical range 380 to 2,600). It wants brighter and more detailed pictures. The goal of 70 is not reached, so it is **not posted**. The best number we have had from vidIQ is 47, for the realistic film the channel owner dropped.
