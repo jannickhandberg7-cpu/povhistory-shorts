@@ -117,7 +117,15 @@ Description for `the_dot`:
 > It's called Troxler fading. Voice made with AI.
 > #shorts #opticalillusion #family #psychology #brainfacts
 
-`read_this` is finished but held back as a spare.
+Description for `read_this`:
+
+> You heard her, didn't you? 🥺 There was no sound. Your brain played it.
+> When you read words that somebody says, the part of your brain that listens to voices wakes up. And her voice was probably the first one it ever learned.
+> What does your mom always say? Write it below 👇
+> Voice made with AI.
+> #shorts #mom #family #psychology #brainfacts
+
+`read_this` is scheduled on Mindworks for 25 Dec 2026, 22:00 Danish time, because the channel owner asked for a new Short at that hour. It is the fourth video that day, so the rule of two starts again on 26 Dec. Before it was scheduled the opening got more life (mom moves her hand, a slow push in) and the dark gaps between the scenes were made shorter.
 
 ## Asked for on 25 December: a Short with a score of at least 70
 
