@@ -3,7 +3,8 @@ import sys, json, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 out=sys.argv[1]; FPS=60; R=300.; BR=11.
 # run times are in beats; keep rings/s just above FPS so the lines drift slowly inwards
-C=dict(pulse=1,bpm=120,edge=56,dur=34.5,runs=[[8,16],[20,26],[30,38],[42,44],[48,56]],rings=[250,188,250,62,250])
+# palette: 5 linear-light RGB stops the rings cycle through; bg: background
+C=dict(palette=[[.03,.62,1],[.10,.20,1],[.45,.07,1],[1,.06,.55],[1,.28,.22]],bg=[.012,.010,.030],pulse=1,bpm=120,edge=56,dur=34.5,runs=[[8,16],[20,26],[30,38],[42,44],[48,56]],rings=[250,188,250,62,250])
 if len(sys.argv)>2: C.update(json.load(open(sys.argv[2])))
 BEAT=60/C['bpm']; DUR=C['dur']; RUNS=[(a*BEAT,b*BEAT) for a,b in C['runs']]; CNT=C['rings']; N=sum(CNT); END=RUNS[-1][1]
 rng=np.random.default_rng(11); D=np.pi/180
@@ -90,6 +91,7 @@ f=ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf',88)
 im=Image.new('L',(64*10,112)); dr=ImageDraw.Draw(im)
 for c in range(10): dr.text((c*64+32,56),str(c),font=f,fill=255,anchor='mm')
 np.array(im).tofile(out+'/digits.bin')
+np.array(C['palette']+[C['bg']],'f4').tofile(out+'/pal.bin')
 open(out+'/info','w').write(f'{F} {N}')
 np.save(out+'/bounces.npy',np.array([(t,a,e) for t,a,e in bounces]))
 print(F,'frames, starts at gap widths',np.degrees((L+Q).min()),np.degrees((L+Q).max()))

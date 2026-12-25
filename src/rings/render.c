@@ -13,24 +13,25 @@ static int N;
 static const float CX=540,CY=885,R=300,S=5.6f,QD=.021f,PI=3.14159265f;
 static float r_[H*W],a_[H*W],k_[H*W],sp_[H*W],buf[H*W][3],bl[2][BH*BW][3],tmp[BH*BW][3];
 static float pop[NM],g[NM+1][3],fr[4000][NC]; static unsigned char dig[112*640],out[H*W*3];
+static float P[6][3];
 static float cl(float x){return x<0?0:x>1?1:x;}
 static float wr(float x){x=fmodf(x+PI,2*PI);if(x<0)x+=2*PI;return x-PI;}
 static float hs(unsigned x){x^=x>>16;x*=0x7feb352dU;x^=x>>15;x*=0x846ca68bU;x^=x>>16;return (x&0xffffff)/16777216.f;}
-static void pal(float x,float*c){static const float P[5][3]={{.03f,.62f,1},{.10f,.20f,1},{.45f,.07f,1},{1,.06f,.55f},{1,.28f,.22f}};
+static void pal(float x,float*c){
  x-=floorf(x);x*=5;int i=(int)x%5,j=(i+1)%5;float f=x-(int)x;f=f*f*(3-2*f);for(int q=0;q<3;q++)c[q]=P[i][q]+(P[j][q]-P[i][q])*f;}
 static void dot(float x,float y,float s,const float*c,float I){int m=(int)(s*3.2f)+1;for(int j=(int)y-m;j<=(int)y+m;j++)if(j>=0&&j<H)for(int i=(int)x-m;i<=(int)x+m;i++)if(i>=0&&i<W){float e=I*expf(-((i-x)*(i-x)+(j-y)*(j-y))/(s*s));for(int q=0;q<3;q++)buf[j*W+i][q]+=c[q]*e;}}
 static void box(float(*b)[3],int rad){ for(int p=0;p<3;p++){float k=1.f/(2*rad+1);
  for(int y=0;y<BH;y++)for(int q=0;q<3;q++){float s=0;for(int i=-rad;i<=rad;i++)s+=(i>=0&&i<BW)?b[y*BW+i][q]:0;for(int x=0;x<BW;x++){tmp[y*BW+x][q]=s*k;if(x+rad+1<BW)s+=b[y*BW+x+rad+1][q];if(x-rad>=0)s-=b[y*BW+x-rad][q];}}
  for(int x=0;x<BW;x++)for(int q=0;q<3;q++){float s=0;for(int i=-rad;i<=rad;i++)s+=(i>=0&&i<BH)?tmp[i*BW+x][q]:0;for(int y=0;y<BH;y++){b[y*BW+x][q]=s*k;if(y+rad+1<BH)s+=tmp[(y+rad+1)*BW+x][q];if(y-rad>=0)s-=tmp[(y-rad)*BW+x][q];}}}}
 static void rd(const char*d,const char*n,void*p,size_t s){char f[600];snprintf(f,600,"%s/%s",d,n);FILE*h=fopen(f,"rb");if(!h||!fread(p,1,s,h))exit(1);fclose(h);}
-int main(int c,char**v){N=atoi(v[4]);int f0=atoi(v[2]),f1=atoi(v[3]);rd(v[1],"rings.bin",g,(N+1)*sizeof g[0]);rd(v[1],"frames.bin",fr,f1*sizeof fr[0]);rd(v[1],"pop.bin",pop,N*sizeof pop[0]);rd(v[1],"digits.bin",dig,sizeof dig);
+int main(int c,char**v){N=atoi(v[4]);int f0=atoi(v[2]),f1=atoi(v[3]);rd(v[1],"pal.bin",P,sizeof P);rd(v[1],"rings.bin",g,(N+1)*sizeof g[0]);rd(v[1],"frames.bin",fr,f1*sizeof fr[0]);rd(v[1],"pop.bin",pop,N*sizeof pop[0]);rd(v[1],"digits.bin",dig,sizeof dig);
  for(int y=0;y<H;y++)for(int x=0;x<W;x++){int i=y*W+x;float dx=x+.5f-CX,dy=y+.5f-CY,r=sqrtf(dx*dx+dy*dy);r_[i]=r;a_[i]=atan2f(dy,dx);
   k_[i]=r<R?-1+ (r-R)*0:(-S+sqrtf(S*S+4*QD*(r-R)))/(2*QD);sp_[i]=r<R?S:sqrtf(S*S+4*QD*(r-R));}
  for(int F=f0;F<f1;F++){float*f=fr[F],t=f[0],pr=f[1],th=f[2],en=f[3],kk=f[4],age=f[5],ha=f[6],fin=f[7],fade=f[8],ca=f[10];
   float hit=expf(-age*6);
   static float sl[2048];for(int i=0;i<2048;i++){float a=i*2*PI/2048-PI;float s=0;
    s+=.95f*powf(cl(cosf(a-(.25f*t-1.0f))),90);s+=.8f*powf(cl(cosf(a-(.25f*t+2.2f))),70);s+=.28f*powf(cl(cosf(a-(-.2f*t+.7f))),40);s+=.22f*powf(cl(cosf(a-(-.17f*t+4.0f))),50);sl[i]=s;}
-  for(int i=0;i<H*W;i++){float*o=buf[i];o[0]=.012f;o[1]=.010f;o[2]=.030f;float r=r_[i],a=a_[i];
+  for(int i=0;i<H*W;i++){float*o=buf[i];o[0]=P[5][0];o[1]=P[5][1];o[2]=P[5][2];float r=r_[i],a=a_[i];
    if(r>=R&&pr<N){float nf=k_[i]+pr;int n=(int)nf;if(n<N){float d=wr(a-th-g[n][0]);float gap=cl(fminf(d+g[n][1],g[n][2]-d)*r+.5f);float on=1-gap;
      if(on>0){float sp=sp_[i],w=.52f*sp,ds=fabsf(nf-n-.5f)*sp,line=cl(w*.5f-ds+.5f)*on;float p[3];pal(n/170.f+.012f*hs(n*7+3),p);
       float s=sl[(int)((a+PI)/(2*PI)*2047)];float base=.36f+.55f*en+.22f*kk*en+.10f*(hs(n*13+1)-.5f);
