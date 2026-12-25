@@ -28,7 +28,7 @@ Approved by the channel owner. Posted and scheduled through Taisly.
 
 `moms_cells` was scheduled for 24 Dec 2026, 18:00 Danish time, but was not published: the posting tool (Taisly) allows 8 videos per channel in about a day, and the limit was used up. It still needs a new time. The other three are not posted yet, the channel owner decides when.
 
-`highschool_drawn` (new opening, in `../highschool3/`): "Why do you miss a high school you never went to? 🏈", scheduled for 25 Dec 2026, 18:00 Danish time.
+`highschool_drawn` (new opening, in `../highschool3/`): "Why do you miss a high school you never went to? 🏈", published on Mindworks on 25 Dec 2026, 18:00 Danish time (the third video that day, scheduled before the rule of two).
 
 ## Third batch (the two favourites from the idea list)
 
@@ -121,7 +121,7 @@ Description for `the_dot`:
 
 ## Asked for on 25 December: a Short with a score of at least 70
 
-`yawn` got a new cut (bigger face and headline from the first frame, bigger figures, no "send this" ending, 36.6 seconds instead of 39.3). vidIQ gave it 23 of 100 (about 1,100 views in a week, typical range 380 to 2,600). It wants brighter and more detailed pictures. Higgsfield gave the first 16 seconds 45 of 100. The goal of 70 was not reached. The channel owner was told, and said yes to posting it anyway: published on Mindworks (YouTube) on 25 December 2026, "Try not to yawn before this ends 🥱". The best number we have had from vidIQ is 47, for the realistic film the channel owner dropped.
+`yawn` got a new cut (bigger face and headline from the first frame, bigger figures, no "send this" ending, 36.6 seconds instead of 39.3). vidIQ gave it 23 of 100 (about 1,100 views in a week, typical range 380 to 2,600). It wants brighter and more detailed pictures. Higgsfield gave the first 16 seconds 45 of 100. The goal of 70 was not reached. The channel owner was told, and said yes to posting it anyway: published on Mindworks (YouTube) on 25 December 2026, "Try not to yawn before this ends 🥱". It had 490 views and 8 likes after 1.4 hours, the first video since "Stare at this word" that YouTube really showed to people. The best number we have had from vidIQ is 47, for the realistic film the channel owner dropped.
 
 ## Made for TikTok (25 December 2026)
 
