@@ -3,7 +3,7 @@ import sys, json, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 out=sys.argv[1]; FPS=60; R=300.; BR=11.
 # run times are in beats; keep rings/s just above FPS so the lines drift slowly inwards
-C=dict(bpm=120,edge=56,dur=34.5,runs=[[8,16],[20,26],[30,38],[42,44],[48,56]],rings=[250,188,250,62,250])
+C=dict(pulse=1,bpm=120,edge=56,dur=34.5,runs=[[8,16],[20,26],[30,38],[42,44],[48,56]],rings=[250,188,250,62,250])
 if len(sys.argv)>2: C.update(json.load(open(sys.argv[2])))
 BEAT=60/C['bpm']; DUR=C['dur']; RUNS=[(a*BEAT,b*BEAT) for a,b in C['runs']]; CNT=C['rings']; N=sum(CNT); END=RUNS[-1][1]
 rng=np.random.default_rng(11); D=np.pi/180
@@ -76,7 +76,7 @@ en=0.
 for i in range(F):
     t=i/FPS; run=any(a<=t<b for a,b in RUNS); en+=((1. if run else 0.)-en)*(.25 if run else .1)
     hits=[(t-s,p) for s,p,e in bounces if s<=t+1e-9]; age,ha=hits[-1]
-    kick=np.exp(-((t+1e-6)%BEAT)*7) if (run or t>=END+1) else 0
+    kick=np.exp(-((t+1e-6)%(BEAT*C['pulse']))*7) if (run or t>=END+1) else 0
     fin=np.clip((t-END-1)/.9,0,1); fin=fin*fin*(3-2*fin); fade=np.clip((DUR-t)/.8,0,1)
     ca=np.clip(1-(t-END-.3)/.5,0,1)
     row=[t,prog(t+1e-7),theta(t),en,kick,age,wrap(ha),fin,fade,N-int(prog(t)+1e-6),ca]
