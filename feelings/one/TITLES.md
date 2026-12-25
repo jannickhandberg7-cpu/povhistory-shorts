@@ -125,7 +125,7 @@ Description for `read_this`:
 > Voice made with AI.
 > #shorts #mom #family #psychology #brainfacts
 
-`read_this` is scheduled on Mindworks for 25 Dec 2026, 22:00 Danish time, because the channel owner asked for a new Short at that hour. It is the fourth video that day, so the rule of two starts again on 26 Dec. Before it was scheduled the opening got more life (mom moves her hand, a slow push in) and the dark gaps between the scenes were made shorter.
+`read_this` was published on Mindworks on 25 Dec 2026, 22:00 Danish time (https://youtu.be/QtJszlMJ8uw), because the channel owner asked for a new Short at that hour. It was the fourth video that day, so the rule of two starts again on 26 Dec. Before it was posted the opening got more life (mom moves her hand, a slow push in) and the dark gaps between the scenes were made shorter.
 
 ## Asked for on 25 December: a Short with a score of at least 70
 
