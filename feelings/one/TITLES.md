@@ -122,3 +122,16 @@ Description for `the_dot`:
 ## Asked for on 25 December: a Short with a score of at least 70
 
 `yawn` got a new cut (bigger face and headline from the first frame, bigger figures, no "send this" ending, 36.6 seconds instead of 39.3). vidIQ gave it 23 of 100 (about 1,100 views in a week, typical range 380 to 2,600). It wants brighter and more detailed pictures. Higgsfield gave the first 16 seconds 45 of 100. The goal of 70 was not reached. The channel owner was told, and said yes to posting it anyway: published on Mindworks (YouTube) on 25 December 2026, "Try not to yawn before this ends 🥱". The best number we have had from vidIQ is 47, for the realistic film the channel owner dropped.
+
+## Made for TikTok (25 December 2026)
+
+| Video | Title |
+|---|---|
+| best_part | Why your favorite song feels so good 🎧 |
+
+Description for TikTok:
+
+> Wait for the best part 🎧 Which song does this to you?
+> #music #brain #psychology #dopamine #fyp
+
+The channel owner posts it on TikTok. It is not posted or scheduled on YouTube.

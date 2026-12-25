@@ -119,3 +119,10 @@ How it was made: still pictures and clips with Higgsfield (seedream_5_5 and magi
 **read_this** (the viewer reads two lines in their mom's voice, the lines are never spoken)
 - Reading what somebody says, silently, gives more activity in the voice areas of the brain than reading about it (16 people in a scanner): https://www.gla.ac.uk/news/archiveofnews/2011/july/headline_205282_en.html and https://eprints.gla.ac.uk/56648
 - Babies a few days old prefer their mother's voice, and babies react to it before birth in one study, but not in every study: https://pubmed.ncbi.nlm.nih.gov/12741744/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3858412 . So the video says "probably".
+
+**best_part** (why a song you love feels so good)
+- Dopamine is released in the reward system at the peak of music people love, and the caudate was already more active while they waited for that peak. The listeners were chosen because music gives them chills, so the video says "people who get chills": https://pubmed.ncbi.nlm.nih.gov/21217764
+- A drug that raises dopamine made music feel better, one that blocks it made it feel worse: https://pubmed.ncbi.nlm.nih.gov/30670642
+- The brain guesses what comes next in a song, and both a good guess and a good surprise can feel nice (that is why the video says "can feel like a tiny win"): https://pubmed.ncbi.nlm.nih.gov/31708393
+- The curve in the graph and the "+1" only show the idea, not measured numbers.
+- The song is cut with `best_part/song.py`, so its big moment lands after "Here it comes" and one second of silence. The song itself is not in this repository.
