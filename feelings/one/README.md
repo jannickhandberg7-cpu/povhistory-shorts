@@ -1,0 +1,135 @@
+# One feeling per video
+
+Shorts (39 to 46 seconds) that each explain one thing. First batch, five feelings: kenopsia, opia, jamais vu, staircase wit, exulansis.
+Second batch, four different kinds to see what works: `moms_cells` (surprising fact), `wrong_name` (funny), `yawn` (challenge), `the_look` (love).
+They replace the list video in `../names/`, which was too short to explain anything properly.
+
+Build one: in its folder run `python3 ../voice.py 7`, `python3 ../trim.py`, `python3 ../timeline.py`,
+`node ../../shared/render.js full <frames folder>`, `python3 ../mix.py <frames folder> ../../../<name>`.
+An optional `pauses.json` in a video folder makes the pause after a line longer.
+`quiet.js` holds the shared drawing code, `<name>/scenes.js` the scenes.
+
+- All pictures and movement are drawn in code. No AI pictures.
+- The voice is an ElevenLabs AI voice. Font: Montserrat, SIL Open Font License 1.1.
+- The song is not in this repository.
+
+## Sources
+
+**kenopsia** (word by John Koenig, The Dictionary of Obscure Sorrows, https://www.thedictionaryofobscuresorrows.com)
+- Places feel eerie when they break a familiar pattern: https://orca.cardiff.ac.uk/id/eprint/151790
+- The hippocampus reacts when what we see does not match what we expect: https://pmc.ncbi.nlm.nih.gov/articles/PMC1661685
+- That this explains kenopsia is our own link. Nobody has tested kenopsia itself.
+
+**opia** (word by John Koenig)
+- 498 visitors at a museum, just over three seconds on average (they watched video clips of faces): https://www.bps.org.uk/research-digest/psychologists-have-identified-length-eye-contact-people-find-most-comfortable
+- Eye contact raises arousal, measured as skin conductance: https://pmc.ncbi.nlm.nih.gov/articles/PMC6558178
+- Eye contact made it slower to find words, in the hardest task only: https://bps.org.uk/research-digest/why-its-hard-talk-and-make-eye-contact-same-time
+
+**jamais vu**
+- About 70 percent stopped at least once because it felt strange, usually after about a minute; "too automatic" and "reality check" are the researchers' own words: https://www.sciencealert.com/?p=173624 and https://gwern.net/doc/psychology/neuroscience/memory/2020-moulin.pdf
+
+**staircase wit**
+- Diderot at the dinner of Jacques Necker: https://en.wikipedia.org/wiki/L%27esprit_de_l%27escalier
+- Stress and cortisol made it harder to recall words: https://pubmed.ncbi.nlm.nih.gov/15772357/
+- That this explains staircase wit is our own link.
+
+**exulansis** (word by John Koenig)
+- Groups of four, one saw the better video and felt left out afterwards: https://www.psychologicalscience.org/news/releases/sharing-our-epic-moments-may-leave-us-feeling-left-out.html
+- Putting feelings into words lowered the reaction of the amygdala: https://pubmed.ncbi.nlm.nih.gov/17576282/
+
+**moms_cells**
+- Male DNA in the blood of 6 of 8 mothers of sons, one of them 27 years after birth: https://pubmed.ncbi.nlm.nih.gov/8570620/
+- Male DNA in the brain of 37 of 59 women, most likely from a pregnancy (their pregnancy history was mostly unknown): https://www.livescience.com/23490-fetal-dna-mom-brain.html
+- In mice with a heart injury, fetal cells moved to the heart and some became heart cells: https://pmc.ncbi.nlm.nih.gov/articles/PMC3365532
+- A later mouse study suggests the cells may not help the heart, so the video does not say that they heal: https://pmc.ncbi.nlm.nih.gov/articles/PMC11350564
+- The mother's cells in the child: https://livescience.com/health/genetics/cells-from-your-mother-likely-infiltrated-your-brain-in-the-womb-and-they-could-survive-for-decades-study-reveals
+
+**wrong_name**
+- More than 1,700 people in five surveys, names swapped within the same group, dogs but not cats, also common among students: https://today.duke.edu/2016/04/misnaming-study
+
+**yawn**
+- Being told to hold a yawn in made the urge stronger, and the motor cortex was linked to how easily people catch yawns (36 adults): https://eprints.nottingham.ac.uk/44492
+- Spread most between family, then friends, then acquaintances, and least between strangers: https://pmc.ncbi.nlm.nih.gov/articles/PMC3233580
+- The number of yawning figures in the video only shows the order, not measured numbers.
+
+**the_look**
+- The word and its usual explanation. How exact the translation is, is debated, so the video says "often explained like this": https://en.wikipedia.org/wiki/Mamihlapinatapai
+- Own silence is explained by fear of rejection, the other person's by lack of interest: https://doi.org/10.1177/0265407596134001
+- Rejection and physical pain light up some of the same areas: https://pubmed.ncbi.nlm.nih.gov/21444827/ . A later study found different patterns inside those areas: https://www.nature.com/ncomms/2014/141117/ncomms6380/full/ncomms6380.html
+
+**back_seat**
+- 18 adults slept a whole night on a slowly rocking bed and a whole night on a still one. With rocking they reached sleep faster, had more deep sleep and fewer awakenings, and their slow brain waves followed the movement: https://pubmed.ncbi.nlm.nih.gov/30686735/ and https://www.sciencedaily.com/releases/2019/01/190124110844.htm
+- The study used a bed, not a car, so the video says "may know". The part about someone else watching the road is a thought ("maybe"), not a result from the study.
+- The two lines in the sleep drawing only show the idea, not measured numbers.
+
+**first_years**
+- Awake babies looked at pictures in a brain scanner. From around one year old, activity in the hippocampus was linked to recognising the picture later: https://pubmed.ncbi.nlm.nih.gov/40112047/ and https://news.yale.edu/2025/03/20/why-dont-we-remember-being-baby-new-study-provides-clues
+- The memories were only tested over a few minutes. Nobody knows if they last, so the video says "may have been made" and "nobody knows".
+
+**fifteen_again**
+- People at a cinema got fresh or week-old popcorn. Those who usually ate popcorn there ate about the same amount of both. In a meeting room the taste mattered: https://pubmed.ncbi.nlm.nih.gov/21859902/ and https://today.usc.edu/habit-makes-bad-food-too-easy-to-swallow/
+- In rats, the brain pattern of a learned habit went away and came back quickly when the reward returned. The researchers think the right cues can switch old habits back on: https://news.mit.edu/2005/habit and https://mcgovern.mit.edu/wp-content/uploads/2019/01/nature04053.pdf
+- Acting like a teenager at your parents' house is described by psychologists as falling back into old roles, and the parents can do it too: https://salon.com/2021/12/01/do-you-feel-like-a-sullen-teen-again-when-you-visit-your-parents-for-the-holidays-youre-not-alone
+- Nobody has measured this exact thing at people's homes. The video uses the habit studies to explain it, so it says "can" and "maybe".
+- How full the buckets are only shows the idea, not measured numbers.
+
+**how_was_school** (the only film made with AI pictures, dropped by the channel owner, not to be posted)
+- Children were played their mother's voice and strangers' voices in a brain scanner. In the younger ones the reward center reacted more to the mother's voice, in the older teenagers more to new voices: https://pubmed.ncbi.nlm.nih.gov/35483917/
+- The change was seen between 13 and 14. Teenagers still recognised their mother's voice almost every time, and the researchers link it to becoming independent: https://med.stanford.edu/news/all-news/2022/04/teenager-brain-mother-voice.html
+- The study measured voices, not why teenagers answer "fine". That link is our own, so the video says "they think" about the reason.
+- How the brain lights up in the video only shows the idea, it is not a real scan.
+
+How it was made: still pictures and clips with Higgsfield (seedream_5_5 and magi_2), all people are invented. The two spoken lines in the car and the line on the phone come from the clips, the narrator is the same ElevenLabs voice as always.
+`how_was_school/film.json` is the cut list, `film.py` cuts the clips to the narration, `caps.js` draws the captions, `brain.py` and `flip.py` light up the brain picture in code. The clips are not in git. To download them again, use the Higgsfield job ids:
+
+| Clip | Shows | Job id |
+|---|---|---|
+| v01 | car, "How was school?" "Fine." | 12efc18a-aaf7-4b34-a85d-8e087ccc32d5 |
+| v02 | the boy, 6, tells everything | f45d2167-5db5-4ba5-861b-f8f785f72c1b |
+| v03 | brain scanner | db06baf1-ef45-40dc-8513-1528c77dfde7 |
+| v06 | friends | cef608d3-0e85-4f04-9aae-be28d28e83ae |
+| v07 | leaving home | 3fd526f4-c0f6-4575-a373-0e0055e32688 |
+| v08 | mom at the table | e3d827d8-4f47-4e82-b644-40cdff1b5eac |
+| v09 | grown up, calls mom | 3f749eb0-f2ff-42ce-b184-d539d078088b |
+| v10 | mom laughs on the phone | 0d1a1832-ce7b-4fd0-9bdf-91901a7c74a2 |
+| v11 | the door closes | acff8c62-ffd2-4ffd-b613-d50453101932 |
+| v12 | mom waits outside the school | 887b0570-8281-4db9-bc67-0058708d5eac |
+| k20 | gold brain (picture) | fc95fcbd-7885-4e92-8965-17c4100631d0 |
+| c05 | blue brain (picture) | 3920a1a7-6fe8-407e-99af-7e0c5e8a7c9f |
+
+**angry_face** (one angry face among twelve, and why you learned to read your parents)
+
+- We often find an angry face faster than a happy one, but the evidence is mixed and depends on the pictures used, so the voice only says the brain "keeps an eye out": https://link.springer.com/article/10.3758/s13414-020-01975-7 and https://pubmed.ncbi.nlm.nih.gov/16366743/
+- Babies tell emotional faces apart from about 5 to 7 months, long before they talk: https://pmc.ncbi.nlm.nih.gov/articles/PMC10043928
+- The step from there to dad's door and mom's "I'm fine" is our own point, not a study. People are drawn with `faces.js`.
+
+**say_color** (say the color, not the word, and then the word is MOM)
+
+- The Stroop effect: reading is so practised that it gets in the way of naming the color: https://pmc.ncbi.nlm.nih.gov/articles/PMC5732992
+- Words that matter to a person pull extra attention: https://en.wikipedia.org/wiki/Emotional_Stroop_test
+- "Probably one of the first you ever said" is an everyday guess, so the voice says "probably".
+
+**the_dot** (the viewer stares at a dot and the family around it fades away)
+- The effect is Troxler fading: still, soft shapes with little contrast in the edge of the view fade when the eyes rest on one spot. It is stronger further from that spot: https://en.wikipedia.org/wiki/Troxler%27s_fading and https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3962462/
+- Researchers still discuss how much happens in the eye and how much in the brain. The video says "your brain" to keep it simple. It does not work for everybody.
+- For the effect to be real, the picture has to stand completely still from 3.5 to 13.8 seconds. Only the ring around the dot moves, and there are no captions while the viewer stares. Blur, contrast and distance are set in `SO` and `PO` in `scenes.js`.
+- You stop smelling your own home: https://www.mentalfloss.com/science/biology/science-explains-why-you-cant-smell-your-own-house
+- Getting used to the good things at home is described by brain researcher Tali Sharot: https://www.npr.org/2024/06/26/g-s1-4136/stuck-in-a-rut-how-to-appreciate-your-life-again-according-to-science . The link between the dot and the people at home is our own thought, so the video says "may".
+
+**read_this** (the viewer reads two lines in their mom's voice, the lines are never spoken)
+- Reading what somebody says, silently, gives more activity in the voice areas of the brain than reading about it (16 people in a scanner): https://www.gla.ac.uk/news/archiveofnews/2011/july/headline_205282_en.html and https://eprints.gla.ac.uk/56648
+- Babies a few days old prefer their mother's voice, and babies react to it before birth in one study, but not in every study: https://pubmed.ncbi.nlm.nih.gov/12741744/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3858412 . So the video says "probably".
+
+**best_part** (why a song you love feels so good)
+- Dopamine is released in the reward system at the peak of music people love, and the caudate was already more active while they waited for that peak. The listeners were chosen because music gives them chills, so the video says "people who get chills": https://pubmed.ncbi.nlm.nih.gov/21217764
+- A drug that raises dopamine made music feel better, one that blocks it made it feel worse: https://pubmed.ncbi.nlm.nih.gov/30670642
+- The brain guesses what comes next in a song, and both a good guess and a good surprise can feel nice (that is why the video says "can feel like a tiny win"): https://pubmed.ncbi.nlm.nih.gov/31708393
+- The curve in the graph and the "+1" only show the idea, not measured numbers.
+- The song is cut with `best_part/song.py`, so its big moment lands after "Here it comes" and one second of silence. The song itself is not in this repository.
+
+**last_finger** (a "put a finger down" game about mom, the last finger is the viewer's own memory)
+- The grasp reflex: a newborn's hand closes around a finger that presses lightly on the palm. It can be seen in all babies in the first 3 months and is usually gone by 6 months, because the growing brain learns to hold it back (Futagi, Toribe and Suzuki 2012, read in full): https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944/ . The voice says "a few months later, your brain switched that off".
+- The reflex may be weaker the first two days, so the voice says "when you were born" and not "the day you were born".
+- "So every time you held her hand after that, you meant it" is our own point, not a study.
+- The game is an old internet format ("put a finger down"). The four memories, the drawings and the ending are our own.
+- Captions sit a little lower than usual in this video (`window.CAPY` in `scenes.js`, read by `quiet.js`), so they do not lie on the hand.

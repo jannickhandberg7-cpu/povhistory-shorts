@@ -1,0 +1,184 @@
+# Titles and descriptions (YouTube and TikTok)
+
+**Posting rule from the channel owner (25 December 2026): at most 2 videos a day on Mindworks, long and short together, counted in Danish time.** Check what is already published and scheduled that day before posting or scheduling anything. Nothing is planned after 25 December: the channel owner cancelled all planned videos, so every new video needs its own yes.
+
+Why: the first five Shorts have 993 to 2,369 views each. The four posted about an hour apart right after them got 2 to 29, and so did the ones after that. The cause is not proven (it may also be Christmas or the topics), but fewer videos give each one more room.
+
+| Video | Title |
+|---|---|
+| kenopsia | Why empty schools feel so wrong 🏫 |
+| opia | Why you can't hold eye contact 👁️ |
+| jamais_vu | Stare at this word for too long 🚪 |
+| staircase_wit | Why the perfect comeback comes too late 💬 |
+| exulansis | When you say "never mind" halfway through 🥺 |
+
+## Posting plan for Mindworks on YouTube (24 December 2026, Danish time)
+
+jamais_vu 01:51, opia 02:51, kenopsia 03:51, staircase_wit 04:51, exulansis 05:51.
+Approved by the channel owner. Posted and scheduled through Taisly.
+
+## Second batch (four different kinds)
+
+| Video | Kind | Title |
+|---|---|---|
+| moms_cells | surprising fact | A part of you may still live inside your mom 🥺 |
+| wrong_name | funny | Why grandma calls you the dog's name 🐶 |
+| yawn | challenge | Try not to yawn before this ends 🥱 |
+| the_look | love | There's a word for that look 👀 |
+
+`moms_cells` was scheduled for 24 Dec 2026, 18:00 Danish time, but was not published: the posting tool (Taisly) allows 8 videos per channel in about a day, and the limit was used up. It still needs a new time. The other three are not posted yet, the channel owner decides when.
+
+`highschool_drawn` (new opening, in `../highschool3/`): "Why do you miss a high school you never went to? 🏈", published on Mindworks on 25 Dec 2026, 18:00 Danish time (the third video that day, scheduled before the rule of two).
+
+## Third batch (the two favourites from the idea list)
+
+| Video | Title |
+|---|---|
+| back_seat | You slept best in the back seat 🚗 |
+| first_years | Your parents remember a version of you that you don't 🥺 |
+
+Not posted yet, the channel owner decides when.
+
+| Video | Title |
+|---|---|
+| fifteen_again | You turn 15 again at your parents' house 🏠 |
+
+`fifteen_again` was published on Mindworks on 24 Dec 2026 at 14:13 Danish time.
+
+## The film with AI pictures (Higgsfield)
+
+| Video | Title |
+|---|---|
+| how_was_school | Why you always said "fine" to your mom 🥺 |
+
+Description for YouTube:
+
+> "How was school?" "Fine." There may be a reason your brain made you do that. 🧠
+> Send this to your mom, or ask her how her day was.
+> The film and the voice are made with AI. The study is real (Abrams et al., Journal of Neuroscience, 2022).
+> #shorts #mom #psychology #family #brainfacts
+
+**Dropped by the channel owner on 24 Dec 2026 (realistic AI pictures are not wanted). Do not post it.**
+
+What the two tools said about the first cut: vidIQ gave 47 of 100 and guessed 486 to 3,492 views in a week (opening a bit slow, title hard to read). Higgsfield gave the first 16 seconds 44 of 100, the hook 25 and holding attention 98.
+Changed after that: shorter opening, darker sky behind a bigger title, a new shot of mom waiting outside the school, a new shot of the door closing, and captions that no longer drop out.
+Higgsfield tested the new opening too: 44 of 100 again, hook 23, holding attention 100. So the changes did not move its score. vidIQ has not seen the new version (no credits left).
+
+## The drawn videos tested with Higgsfield's score
+
+Higgsfield's free "virality predictor" was used on the first 16 seconds of old and new videos. It guesses how the brain reacts, it does not promise views.
+
+| Video (first 16 s, no music) | Total | Hook | Viral |
+|---|---|---|---|
+| **an empty dark picture without any sound** | **61** | **50** | **60** |
+| a black screen with only the voice from the_dot | 58 | 43 | 56 |
+| the_dot, final picture | 58 | 42 | 60 |
+| the_dot, final picture with the song | 56 | 40 | 60 |
+| the_dot, lighter blue background | 57 | 41 | 61 |
+| the_dot, family moves in the opening | 53 | 35 | 57 |
+| say_color, test version | 50 | 32 | 53 |
+| parents | 47 | 31 | 46 |
+| home | 47 | 26 | 51 |
+| jamais_vu | 47 | 27 | 50 |
+| read_this | 45 | 26 | 48 |
+| yawn | 44 | 26 | 46 |
+| how_was_school | 44 | 23 | 48 |
+| angry_face, test version | 41 | 24 | 42 |
+
+**Do not steer after this score.** An empty, silent picture beat every video we made. The tool sets the scale from each video's own weakest and strongest moment, so a video with strong moments gets a lower number. Across 18 tests the score and the predicted brain response went in opposite directions (correlation -0.91). The hook number follows the first 4 seconds only and seems to stop at about 79, so "80 on everything" cannot be reached. An earlier note here said the_dot was best because of this score. That conclusion was wrong.
+vidIQ has not judged `the_dot` (no credits left on 24 Dec).
+
+| Video | Title |
+|---|---|
+| angry_face | You learned to read the room before you could read 🥺 |
+| say_color | Say the color. Not the word. 🧠 |
+| the_dot | Stare at the dot until they disappear 👁️ |
+| read_this | Read this in your mom's voice 🥺 |
+
+`angry_face` was scheduled on Mindworks for 26 Dec 2026, 18:00 Danish time. On 25 Dec the channel owner said to delete everything that is planned. It has to be deleted by hand in Taisly. Do not schedule it again without a new yes. `say_color` was sent to Mindworks on 24 Dec 2026 at 17:57 Danish time. `the_dot` is finished and waits for a yes.
+
+Description for `angry_face`:
+
+> How fast did you find the angry face? 👀
+> Tag someone who always knows when something is wrong.
+> Voice made with AI.
+> #shorts #psychology #family #childhood #brainfacts
+
+Description for `say_color`:
+
+> Did you say the color, or did you read the word? 🧠
+> It's called the Stroop effect. Voice made with AI.
+> #shorts #psychology #mom #braintest #brainfacts
+
+Description for `the_dot`:
+
+> Stare at the dot. Who disappeared first? 👁️
+> Didn't work? Hold the phone closer and try again. It works for most people, not for everyone.
+> It's called Troxler fading. Voice made with AI.
+> #shorts #opticalillusion #family #psychology #brainfacts
+
+Description for `read_this`:
+
+> You heard her, didn't you? 🥺 There was no sound. Your brain played it.
+> When you read words that somebody says, the part of your brain that listens to voices wakes up. And her voice was probably the first one it ever learned.
+> What does your mom always say? Write it below 👇
+> Voice made with AI.
+> #shorts #mom #family #psychology #brainfacts
+
+`read_this` was published on Mindworks on 25 Dec 2026, 22:00 Danish time (https://youtu.be/QtJszlMJ8uw), because the channel owner asked for a new Short at that hour. It was the fourth video that day, so the rule of two starts again on 26 Dec. Before it was posted the opening got more life (mom moves her hand, a slow push in) and the dark gaps between the scenes were made shorter.
+
+## Asked for on 25 December: a Short with a score of at least 70
+
+`yawn` got a new cut (bigger face and headline from the first frame, bigger figures, no "send this" ending, 36.6 seconds instead of 39.3). vidIQ gave it 23 of 100 (about 1,100 views in a week, typical range 380 to 2,600). It wants brighter and more detailed pictures. Higgsfield gave the first 16 seconds 45 of 100. The goal of 70 was not reached. The channel owner was told, and said yes to posting it anyway: published on Mindworks (YouTube) on 25 December 2026, "Try not to yawn before this ends 🥱". It had 490 views and 8 likes after 1.4 hours, the first video since "Stare at this word" that YouTube really showed to people. The best number we have had from vidIQ is 47, for the realistic film the channel owner dropped.
+
+## Made for TikTok (25 December 2026)
+
+| Video | Title |
+|---|---|
+| best_part | Why your favorite song feels so good 🎧 |
+
+Description for TikTok:
+
+> Wait for the best part 🎧 Which song does this to you?
+> #music #brain #psychology #dopamine #fyp
+
+The channel owner posts it on TikTok. It is not posted or scheduled on YouTube.
+
+## Made with a back and forth between the analysis tools (26 December 2026)
+
+| Video | Title |
+|---|---|
+| last_finger | Put a finger down: mom edition 🥺 (the last one is yours) |
+
+Published on Mindworks (YouTube) on 26 Dec 2026, 07:37 Danish time (https://youtu.be/1FShQoGik0Y). It is the first video of that day. The channel owner asked for one more video, posted 6 hours after the request, made after looking at what works for others and asking the tools what they would change.
+
+What works for others: the viewer has to do something. "Put a finger down - Caring mom edition" has about 20 million views (https://www.youtube.com/shorts/DQBOv_VONss), "Spoiled Kid Edition" 3.3 million (https://www.youtube.com/shorts/zH_rP7E-qJY), and Mind Boost Daily, a small channel, got 5.9 million with "If You Raise More Than 4 Fingers, You're Becoming Colder" on a black screen with white words and a calm voice (https://www.youtube.com/shorts/tnFapg_pgN0). Only the old game format is used. The memories, drawings and ending are our own.
+
+What the tools said, and what was done with it:
+
+| Tool | Said | Done |
+|---|---|---|
+| FeedHive AI | leave the last finger open, so viewers add their own memory in the comments | yes, the whole video is built on it |
+| FeedHive AI | about 3 seconds per finger, cut the line that says the same twice | yes |
+| FeedHive AI | keep about 2 seconds of quiet after "Something only she did", 1.7 at the shortest | 1.7 seconds |
+| Perplexity (through Blotato) | the quiet is too long, 1 to 1.3 seconds | shortened from 2.1 to 1.7 seconds |
+| Perplexity | open with "Put a finger down if your mom ever did this", strongest memory (the arm in the car) last | yes |
+| Perplexity | people leave when the game is over, so keep the hand closed | yes, "Don't open your hand yet" |
+| Perplexity | start with the hand, not with the car | yes |
+| Perplexity | end with "send this to her" | no, those endings have not worked for us |
+| Perplexity | cut the part about the brain | no, the channel owner wants the reason |
+| Higgsfield | hand first 46 (hook 25), car first 46 (hook 27) of 100, so no real difference. Lowest right after the first second | the fingers move more in the first second and the first line is 8 % faster. Measured again after that: 46 (hook 27), so the number did not really move |
+| vidIQ | no credits left until midnight UTC, only the free text check | |
+
+FeedHive AI wanted the title "The last finger is yours 🥺". Perplexity first said the same, and then changed to the title above when it heard that the big videos have the game in their title. The Higgsfield number is one opinion only, see the test with the empty picture further up.
+
+Description for `last_finger`:
+
+> Put a finger down if your mom ever did this. 🥺 Four of them are ours. The last finger is yours: something only she did. Write it below 👇
+> It counts no matter who raised you.
+> When you were born, your hand closed around any finger it could find, all on its own. It's called the grasp reflex, and it is usually gone by about 6 months, because your growing brain learns to hold it back.
+> Source: Futagi, Toribe and Suzuki (2012), The Grasp Reflex and Moro Reflex in Infants.
+> Voice made with AI.
+> #shorts #mom #family #psychology #brainfacts
+
+First comment to pin: "What's one tiny thing your mom did that nobody else ever did? 🥺"
