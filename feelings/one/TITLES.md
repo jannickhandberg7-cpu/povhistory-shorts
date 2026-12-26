@@ -143,3 +143,42 @@ Description for TikTok:
 > #music #brain #psychology #dopamine #fyp
 
 The channel owner posts it on TikTok. It is not posted or scheduled on YouTube.
+
+## Made with a back and forth between the analysis tools (26 December 2026)
+
+| Video | Title |
+|---|---|
+| last_finger | Put a finger down: mom edition 🥺 (the last one is yours) |
+
+Scheduled on Mindworks (YouTube) for 26 Dec 2026, 07:37 Danish time. The channel owner asked for one more video, posted 6 hours after the request, made after looking at what works for others and asking the tools what they would change.
+
+What works for others: the viewer has to do something. "Put a finger down - Caring mom edition" has about 20 million views (https://www.youtube.com/shorts/DQBOv_VONss), "Spoiled Kid Edition" 3.3 million (https://www.youtube.com/shorts/zH_rP7E-qJY), and Mind Boost Daily, a small channel, got 5.9 million with "If You Raise More Than 4 Fingers, You're Becoming Colder" on a black screen with white words and a calm voice (https://www.youtube.com/shorts/tnFapg_pgN0). Only the old game format is used. The memories, drawings and ending are our own.
+
+What the tools said, and what was done with it:
+
+| Tool | Said | Done |
+|---|---|---|
+| FeedHive AI | leave the last finger open, so viewers add their own memory in the comments | yes, the whole video is built on it |
+| FeedHive AI | about 3 seconds per finger, cut the line that says the same twice | yes |
+| FeedHive AI | keep about 2 seconds of quiet after "Something only she did", 1.7 at the shortest | 1.7 seconds |
+| Perplexity (through Blotato) | the quiet is too long, 1 to 1.3 seconds | shortened from 2.1 to 1.7 seconds |
+| Perplexity | open with "Put a finger down if your mom ever did this", strongest memory (the arm in the car) last | yes |
+| Perplexity | people leave when the game is over, so keep the hand closed | yes, "Don't open your hand yet" |
+| Perplexity | start with the hand, not with the car | yes |
+| Perplexity | end with "send this to her" | no, those endings have not worked for us |
+| Perplexity | cut the part about the brain | no, the channel owner wants the reason |
+| Higgsfield | hand first 46 (hook 25), car first 46 (hook 27) of 100, so no real difference. Lowest right after the first second | the fingers move more in the first second and the first line is 8 % faster |
+| vidIQ | no credits left until midnight UTC, only the free text check | |
+
+FeedHive AI wanted the title "The last finger is yours 🥺". Perplexity first said the same, and then changed to the title above when it heard that the big videos have the game in their title. The Higgsfield number is one opinion only, see the test with the empty picture further up.
+
+Description for `last_finger`:
+
+> Put a finger down if your mom ever did this. 🥺 Four of them are ours. The last finger is yours: something only she did. Write it below 👇
+> It counts no matter who raised you.
+> When you were born, your hand closed around any finger it could find, all on its own. It's called the grasp reflex, and it is usually gone by about 6 months, because your growing brain learns to hold it back.
+> Source: Futagi, Toribe and Suzuki (2012), The Grasp Reflex and Moro Reflex in Infants.
+> Voice made with AI.
+> #shorts #mom #family #psychology #brainfacts
+
+First comment to pin: "What's one tiny thing your mom did that nobody else ever did? 🥺"

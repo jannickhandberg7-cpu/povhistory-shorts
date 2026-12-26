@@ -126,3 +126,10 @@ How it was made: still pictures and clips with Higgsfield (seedream_5_5 and magi
 - The brain guesses what comes next in a song, and both a good guess and a good surprise can feel nice (that is why the video says "can feel like a tiny win"): https://pubmed.ncbi.nlm.nih.gov/31708393
 - The curve in the graph and the "+1" only show the idea, not measured numbers.
 - The song is cut with `best_part/song.py`, so its big moment lands after "Here it comes" and one second of silence. The song itself is not in this repository.
+
+**last_finger** (a "put a finger down" game about mom, the last finger is the viewer's own memory)
+- The grasp reflex: a newborn's hand closes around a finger that presses lightly on the palm. It can be seen in all babies in the first 3 months and is usually gone by 6 months, because the growing brain learns to hold it back (Futagi, Toribe and Suzuki 2012, read in full): https://pmc.ncbi.nlm.nih.gov/articles/PMC3384944/ . The voice says "a few months later, your brain switched that off".
+- The reflex may be weaker the first two days, so the voice says "when you were born" and not "the day you were born".
+- "So every time you held her hand after that, you meant it" is our own point, not a study.
+- The game is an old internet format ("put a finger down"). The four memories, the drawings and the ending are our own.
+- Captions sit a little lower than usual in this video (`window.CAPY` in `scenes.js`, read by `quiet.js`), so they do not lie on the hand.
