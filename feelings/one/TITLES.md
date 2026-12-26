@@ -150,7 +150,7 @@ The channel owner posts it on TikTok. It is not posted or scheduled on YouTube.
 |---|---|
 | last_finger | Put a finger down: mom edition 🥺 (the last one is yours) |
 
-Scheduled on Mindworks (YouTube) for 26 Dec 2026, 07:37 Danish time. The channel owner asked for one more video, posted 6 hours after the request, made after looking at what works for others and asking the tools what they would change.
+Published on Mindworks (YouTube) on 26 Dec 2026, 07:37 Danish time (https://youtu.be/1FShQoGik0Y). It is the first video of that day. The channel owner asked for one more video, posted 6 hours after the request, made after looking at what works for others and asking the tools what they would change.
 
 What works for others: the viewer has to do something. "Put a finger down - Caring mom edition" has about 20 million views (https://www.youtube.com/shorts/DQBOv_VONss), "Spoiled Kid Edition" 3.3 million (https://www.youtube.com/shorts/zH_rP7E-qJY), and Mind Boost Daily, a small channel, got 5.9 million with "If You Raise More Than 4 Fingers, You're Becoming Colder" on a black screen with white words and a calm voice (https://www.youtube.com/shorts/tnFapg_pgN0). Only the old game format is used. The memories, drawings and ending are our own.
 
@@ -167,7 +167,7 @@ What the tools said, and what was done with it:
 | Perplexity | start with the hand, not with the car | yes |
 | Perplexity | end with "send this to her" | no, those endings have not worked for us |
 | Perplexity | cut the part about the brain | no, the channel owner wants the reason |
-| Higgsfield | hand first 46 (hook 25), car first 46 (hook 27) of 100, so no real difference. Lowest right after the first second | the fingers move more in the first second and the first line is 8 % faster |
+| Higgsfield | hand first 46 (hook 25), car first 46 (hook 27) of 100, so no real difference. Lowest right after the first second | the fingers move more in the first second and the first line is 8 % faster. Measured again after that: 46 (hook 27), so the number did not really move |
 | vidIQ | no credits left until midnight UTC, only the free text check | |
 
 FeedHive AI wanted the title "The last finger is yours 🥺". Perplexity first said the same, and then changed to the title above when it heard that the big videos have the game in their title. The Higgsfield number is one opinion only, see the test with the empty picture further up.
