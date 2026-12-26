@@ -133,3 +133,11 @@ How it was made: still pictures and clips with Higgsfield (seedream_5_5 and magi
 - "So every time you held her hand after that, you meant it" is our own point, not a study.
 - The game is an old internet format ("put a finger down"). The four memories, the drawings and the ending are our own.
 - Captions sit a little lower than usual in this video (`window.CAPY` in `scenes.js`, read by `quiet.js`), so they do not lie on the hand.
+
+**which_arm** (a real experiment the viewer takes part in: which arm do you hold a pretend baby with?)
+- 300 students imagined holding an expensive vase, an old shoebox and a baby. 81 % held the vase in the right arm, 66 % held the baby in the left (Almerigi, Carbary and Harris 2002, abstract read): https://pubmed.ncbi.nlm.nih.gov/12030447/ . The voice says "eight in ten" and "two in three".
+- Three meta-analyses of forty studies find the same left side for babies, weaker for left-handed people and for men (Packheiser et al. 2019, abstract read): https://pubmed.ncbi.nlm.nih.gov/31254542/ . In an imagination test from 2000 left-handed people were close to half and half, so the video does not say that everybody does it: https://pubmed.ncbi.nlm.nih.gov/10857703/
+- "Your mom probably held you there too": about 66 to 72 % of mothers hold their baby on the left. The same paper explains that the baby's face is then in the left half of what she sees, which goes mainly to the right half of the brain (Boulinguez-Ambroise et al. 2020, abstract read): https://pmc.ncbi.nlm.nih.gov/articles/PMC7335100/
+- The reason is still discussed, so the voice says "you may be putting the baby where your brain reads its face best". The face explanation is supported here for women, not for men (Bourne and Todd 2004, abstract read): https://pubmed.ncbi.nlm.nih.gov/15323114/
+- "Right next to her heart" only says where the baby's head lies. The video does not claim that the heartbeat is the reason.
+- You see your own arms, so your left is on the left. Mom faces the viewer, so her left is on the right side of the picture and is marked "her left".

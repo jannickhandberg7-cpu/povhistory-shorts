@@ -95,7 +95,7 @@ vidIQ has not judged `the_dot` (no credits left on 24 Dec).
 | the_dot | Stare at the dot until they disappear 👁️ |
 | read_this | Read this in your mom's voice 🥺 |
 
-`angry_face` was scheduled on Mindworks for 26 Dec 2026, 18:00 Danish time. On 25 Dec the channel owner said to delete everything that is planned. It has to be deleted by hand in Taisly. Do not schedule it again without a new yes. `say_color` was sent to Mindworks on 24 Dec 2026 at 17:57 Danish time. `the_dot` is finished and waits for a yes.
+`angry_face` was scheduled on Mindworks for 26 Dec 2026, 18:00 Danish time. On 25 Dec the channel owner said to delete everything that is planned. It could only be deleted by hand in Taisly, and on 26 Dec at 16:23 Danish time it was gone from Taisly's list, so nothing is planned any more. Do not schedule it again without a new yes. `say_color` was sent to Mindworks on 24 Dec 2026 at 17:57 Danish time. `the_dot` is finished and waits for a yes.
 
 Description for `angry_face`:
 
@@ -182,3 +182,42 @@ Description for `last_finger`:
 > #shorts #mom #family #psychology #brainfacts
 
 First comment to pin: "What's one tiny thing your mom did that nobody else ever did? 🥺"
+
+## A test you do yourself (26 December 2026)
+
+| Video | Title |
+|---|---|
+| which_arm | Pretend you're holding a baby. Which arm? 🥺 |
+
+Published on Mindworks (YouTube) on 26 Dec 2026, 16:21 Danish time (https://youtu.be/gIM3vwZoEzU). It is the second video of that day, so the limit of 2 is reached. The channel owner asked for one more video, posted as soon as it was finished.
+
+The viewer takes part in a real experiment with empty arms, and the question at the end can be answered with one word. The last picture is the same as the first, so it can play again without a jump.
+
+What the tools said before the voice was recorded, and what was done with it:
+
+| Tool | Said | Done |
+|---|---|---|
+| FeedHive AI | add a small promise right after the first question ("Hold that answer") | yes, as "Remember that." |
+| FeedHive AI | replace the line "And it wasn't your arm that chose" with a short question | yes, "So who chose?" |
+| FeedHive AI | shorten the long line about the brain | yes |
+| FeedHive AI | cut the quiet after "Did you just switch arms?" | shortened to 0.6 seconds |
+| Perplexity (through Blotato) | say two in three, not "most of them", for the baby | yes |
+| Perplexity | people leave between the study and the brain | the question "So who chose?" sits there now |
+| Perplexity | cut the part about mom | no, family is what the viewers like, and it is the point of the video |
+| Both | this title out of three | yes |
+
+Description for `which_arm`:
+
+> Which arm did you pick? And did you switch for the vase? Tell me below 👇
+> In a study, 300 people imagined holding both. 81% held the expensive vase in their right arm, but 66% held the baby in their left.
+> One explanation: what you see on your left goes to the right side of your brain, which is better at reading faces. Left-handed people are more mixed, and scientists still discuss the reason.
+> Sources: Almerigi, Carbary and Harris (2002), Most adults show opposite-side biases in the imagined holding of infants and objects. Packheiser et al. (2019), Handedness and sex effects on lateral biases in human cradling.
+> Voice made with AI.
+> #shorts #baby #mom #psychology #brainfacts
+
+First comment to pin: "Left or right? And are you left-handed? 👀"
+
+Description for TikTok:
+
+> Did you switch arms? 👀 Tell me which one you picked.
+> #baby #mom #psychology #brainfacts #fyp

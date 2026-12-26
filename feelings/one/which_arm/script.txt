@@ -1,0 +1,14 @@
+[lively, inviting, close] Quick. Pretend you're holding a baby.
+[curious, close] Which arm is its head on?
+[playful, quiet] Remember that.
+[playful, amused] Now swap the baby for a really expensive vase.
+[knowing, amused] Did you just switch arms?
+[curious, explaining] In one study, eight in ten put the vase on the right.
+[softly, fond] But two in three put the baby on the left.
+[curious, close] So who chose?
+[curious, explaining] What you see on your left goes to the right side of your brain.
+[softly, amazed] And that side is better at reading faces.
+[warm, gentle] So you may be putting the baby where your brain reads its face best.
+[tender, slow] Your mom probably held you there too.
+[tender, quiet] On her left. Right next to her heart.
+[gentle, curious] So, which arm was yours?
