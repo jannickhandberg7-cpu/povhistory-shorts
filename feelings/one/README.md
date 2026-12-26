@@ -141,3 +141,16 @@ How it was made: still pictures and clips with Higgsfield (seedream_5_5 and magi
 - The reason is still discussed, so the voice says "you may be putting the baby where your brain reads its face best". The face explanation is supported here for women, not for men (Bourne and Todd 2004, abstract read): https://pubmed.ncbi.nlm.nih.gov/15323114/
 - "Right next to her heart" only says where the baby's head lies. The video does not claim that the heartbeat is the reason.
 - You see your own arms, so your left is on the left. Mom faces the viewer, so her left is on the right side of the picture and is marked "her left".
+
+**childhood_home** (walk through your childhood home in the dark, and why you may still know the way)
+- A man called E.P. had virtually complete damage to the hippocampus on both sides. He could recall the layout of the region where he grew up, and had left more than 50 years before, as well as or better than people his age who also grew up there and moved away. He had no knowledge of the neighborhood he moved to after he lost his memory (Teng and Squire 1999, *Nature*, abstract read): https://pubmed.ncbi.nlm.nih.gov/10458163/
+- "Old places seem to get stored somewhere else" is the authors' conclusion: the medial temporal lobe is not the permanent home of spatial maps. The voice says "it seems". Where exactly they are kept is not said in the paper, so the houses in the drawn brain only show the idea.
+- A second patient, K.C., was normal on tests of his neighborhood, but had lost details such as small landmarks (Rosenbaum et al. 2000, abstract read): https://pubmed.ncbi.nlm.nih.gov/11017178/ . So the video does not say that every detail stays.
+- The light switch, the creaking step and the junk drawer are our own examples, not from a study. "Your brain never did" is our own picture.
+- The kitchen, the maps and all figures are drawn in code. The last picture is the same as the first, so the Short can loop.
+
+**moms_number** (say your mom's phone number, now your best friend's)
+- Pulling something out of memory makes it last better than reading it again: Roediger and Karpicke 2006 (abstract read) https://pubmed.ncbi.nlm.nih.gov/16507066/ and Karpicke and Roediger 2008 (abstract read) https://pubmed.ncbi.nlm.nih.gov/18276894/ . They tested texts and foreign words, not phone numbers, so the path in the head is our own picture of the idea.
+- "More than half of the parents couldn't call their own kids without looking it up": 53 % in a survey of 6,000 people in the UK, France, Germany, Italy, Spain and Benelux, made for Kaspersky Lab in 2015 (report read). The number is for parents aged 35 and up. A company that sells phone security paid for it: https://www.reasonwhy.es/media/library/estudio-digital-amnesia-reasonwhy.es_.pdf
+- In the same survey up to 60 % could still call the house they lived in at age 10. That is why the voice says "you probably only got one of them" and not that everybody does.
+- A phone number is only ever shown as ten dots, never as digits. The pinned comment asks whose number it is, never for the number.

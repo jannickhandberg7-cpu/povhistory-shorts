@@ -221,3 +221,57 @@ Description for TikTok:
 
 > Did you switch arms? 👀 Tell me which one you picked.
 > #baby #mom #psychology #brainfacts #fyp
+
+## Two new ones: home and mom (26 and 27 December 2026)
+
+| Video | Title | When (Danish time) |
+|---|---|---|
+| childhood_home | Your brain never left your childhood home 🏠 | 26 Dec, 23:30 |
+| moms_number | Say your mom's phone number. Now your best friend's 👀 | 27 Dec, 11:00 |
+
+Both are scheduled on Mindworks (YouTube) through Taisly. The channel owner asked for exactly these two, at these times. `childhood_home` is the third video on 26 December, one more than the normal limit of 2 a day, because the channel owner asked for it after the rule was made. `moms_number` is the first one on 27 December.
+
+What the tools said before the voices were recorded, and what was done with it:
+
+| Tool | Video | Said | Done |
+|---|---|---|---|
+| FeedHive AI | childhood_home | cut the question at the end and stop on the kitchen light | yes, the question is the pinned comment instead |
+| FeedHive AI | childhood_home | the line about where places are stored is too vague | yes, shorter and with "it seems" |
+| Perplexity (through Blotato) | childhood_home | people leave when the study starts, bridge it with "this isn't just nostalgia" | yes |
+| Perplexity | childhood_home | cut the kitchen light | no, it is the last picture and leads back to the first |
+| Both | childhood_home | this title | yes |
+| FeedHive AI | moms_number | open with a test: "Quick. Say your mom's number. Now your best friend's." | yes |
+| FeedHive AI | moms_number | cut "maybe somebody else has it today" | yes |
+| Perplexity | moms_number | not everybody knows a number, and calling it does not promise a memory for life | yes, "you probably only got one of them" |
+| Perplexity | moms_number | this title out of three, and this one will probably reach most people | yes |
+
+Description for `childhood_home`:
+
+> Walk through your childhood home in the dark. You may still know where the light switch is, which step creaks and which drawer has all the junk.
+> What's the first thing you see when you open the door? Tell me below 👇
+> In a study from 1999, a man whose hippocampus was almost completely gone could not learn the way around his new neighborhood. But he still knew the place he grew up in, as well as others his age, and he had left it more than 50 years before.
+> Source: Teng and Squire (1999), Memory for places learned long ago is intact after hippocampal damage, Nature.
+> Voice made with AI.
+> #shorts #childhood #home #memory #psychology
+
+First comment to pin: "What's the first thing you see when you open the door? 🚪"
+
+TikTok:
+
+> What's the first thing you see when you open the door? 🏠
+> #childhood #home #nostalgia #psychology #fyp
+
+Description for `moms_number`:
+
+> Did you get your mom's? And your best friend's? Tell me whose number you still know by heart 👇 (Just whose, never the number.)
+> Finding something in your memory makes it stick better than just seeing it again. In a survey from 2015 with 6,000 people in Europe, 53% of parents aged 35 and up couldn't call their children without looking up the number.
+> Sources: Roediger and Karpicke (2006), Test-Enhanced Learning. Kaspersky Lab (2015), The Rise and Impact of Digital Amnesia.
+> Voice made with AI.
+> #shorts #mom #family #memory #psychology
+
+First comment to pin: "Whose number do you still know by heart? 📞 (Just whose, not the number!)"
+
+TikTok:
+
+> Whose number do you still know by heart? 📞 (just whose, not the number)
+> #mom #family #memory #psychology #fyp
