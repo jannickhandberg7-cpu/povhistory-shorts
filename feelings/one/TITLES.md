@@ -229,7 +229,7 @@ Description for TikTok:
 | childhood_home | Your brain never left your childhood home 🏠 | 26 Dec, 23:30 |
 | moms_number | Say your mom's phone number. Now your best friend's 👀 | 27 Dec, 11:00 |
 
-Both are scheduled on Mindworks (YouTube) through Taisly. The channel owner asked for exactly these two, at these times. `childhood_home` is the third video on 26 December, one more than the normal limit of 2 a day, because the channel owner asked for it after the rule was made. `moms_number` is the first one on 27 December.
+`childhood_home` was published on Mindworks (YouTube) on 26 Dec 2026 at 23:30 Danish time (https://youtu.be/omTMrHtVj5Q). `moms_number` is scheduled there through Taisly. The channel owner asked for exactly these two, at these times. `childhood_home` is the third video on 26 December, one more than the normal limit of 2 a day, because the channel owner asked for it after the rule was made. `moms_number` is the first one on 27 December.
 
 What the tools said before the voices were recorded, and what was done with it:
 
