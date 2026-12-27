@@ -320,7 +320,7 @@ One new Short, asked for with "we should make one more like the one about time w
 
 | Video | Title | Link | Published (Danish time) |
 |---|---|---|---|
-| `saturdays` | Your parents only get 940 Saturdays with you 🥺 | scheduled | 27 December, 22:00 (number three that day, the channel owner chose the time) |
+| `saturdays` | Your parents only get 940 Saturdays with you 🥺 | https://youtu.be/DAwd39Bqya0 | 27 December, 21:46 (number three that day, the channel owner asked for it) |
 
 Why this idea: the parents video is still our most watched (2,667 views on 26 December). The form is the same: a surprising fact about time, small everyday things, a number that gets smaller, why it feels that way, a warm ending. The story is new. Shorts by others about the same thing do well too: "You Only Get 18 Summers" has 9.5 million views, and "How Many Hours Do We Actually Have With Our Kids?" has 1.4 million, 31 times what that channel normally gets (vidIQ). They talk to the parents. Ours talks to the child.
 
