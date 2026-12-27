@@ -351,3 +351,32 @@ TikTok:
 
 > Your parents only get 940 Saturdays with you 🥺 Cartoons, pancakes or cleaning day?
 > #family #parents #mom #childhood #fyp
+
+## Your longest friendship (27 December 2026)
+
+One new Short, asked for with "analyse what worked well and badly, make a video that can only go viral, and upload it when you are done".
+
+| Video | Title | Link | Published (Danish time) |
+|---|---|---|---|
+| `longest` | This person will know you longer than your mom 🥺 | https://youtu.be/-Oe44B9Ykas | 27 December, 23:26 (number four that day, the channel owner asked for it) |
+
+What the numbers said on 27 December at 23:20: family, "you/your" and something the viewer can answer do best (parents 2,667 on 26 December, mom edition 1,582, mom's voice 1,453). 940 Saturdays had the fastest first hours so far (538 views in 1.6 hours). Names of feelings and titles with "Why" or "When" do worst (1 to 201).
+
+Why this idea: we had never made one about siblings. "Your sibling was there from page one", from a channel with 14,700 subscribers, got 136,600 views in two days (vidIQ). The subject can also be sent to one exact person. Nobody can promise that a video goes viral.
+
+Description for `longest`:
+
+> What did you two fight about the most? 👇
+> For many people, a brother or sister is the longest relationship of their life. Researchers counted between 7 and 8 fights an hour between small siblings, so about one every eight minutes.
+> But a review of 93 studies found that children with more siblings are a bit better at understanding what someone else is thinking.
+> No siblings? It counts for the cousin or friend who was always there.
+> Sources: Kramer (2010), The Essential Ingredients of Successful Sibling Relationships. Perlman and Ross (2005). Devine and Hughes (2018), Family Correlates of False Belief Understanding in Early Childhood. Northwestern Institute for Policy Research (2023).
+> Voice made with AI.
+> #shorts #siblings #family #brother #sister
+
+First comment to pin: "What did you two fight about the most? 😂"
+
+TikTok:
+
+> This person will know you longer than your mom 🥺 What did you two fight about the most?
+> #siblings #brother #sister #family #fyp
