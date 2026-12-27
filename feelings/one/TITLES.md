@@ -275,3 +275,41 @@ TikTok:
 
 > Whose number do you still know by heart? 📞 (just whose, not the number)
 > #mom #family #memory #psychology #fyp
+
+## What your mom ate (27 December 2026)
+
+One new Short, asked for with "make a new video and upload it when you are done". It is number two on 27 December, so the limit of two a day is kept.
+
+| Video | Title | Link | Published (Danish time) |
+|---|---|---|---|
+| `moms_food` | You tasted your mom's cooking before you were born 🥺 | https://youtu.be/X00BKVLHFvI | 27 December, 15:44 |
+
+Why this idea: a hospital's Short from 21 December, "Why Is Mom's or Grandma's Food Better Than Ours?", got 19,300 views, 14 times what that channel normally gets (vidIQ). Our own best Shorts are also about mom, and here everybody can answer with one word.
+
+What Perplexity (through Blotato) said about the first script, and what was done with it:
+
+| Said | Done |
+|---|---|
+| people leave when the study starts | yes, "Scientists even caught it on scans", and the study became a joke about carrot and kale |
+| safer words about the water | yes, "the taste of what she ate got into the water around you" |
+| the line about the three year olds is too long | partly, it is shorter |
+| the last line, "everyone else started nine months too late", is not clear | yes, "But she had a nine month head start" |
+| this title out of three | yes |
+| ask for one meal and not just "what meal" | yes, in the pinned comment |
+
+Description for `moms_food`:
+
+> What's the one meal? One word is enough 👇
+> You may have tasted your mom's cooking before you were born. The taste of what she eats gets into the water around the baby, and the baby swallows it.
+> In a study from 2022, babies before birth made more faces like a laugh when their mom had carrot, and more faces like crying when she had kale. When 12 of the children were three, they still made fewer unhappy faces at the smell they knew from before birth.
+> It counts for whoever cooked for you.
+> Sources: Mennella, Jagnow and Beauchamp (2001), Prenatal and postnatal flavor learning by human infants. Ustun et al. (2022), Flavor Sensing in Utero and Emerging Discriminative Behaviors in the Human Fetus. Reissland et al. (2026), Do Human Fetuses Form Long-Lasting Chemosensory Memories?
+> Voice made with AI.
+> #shorts #mom #food #psychology #brainfacts
+
+First comment to pin: "What's the one meal? 🍝 (One word is enough)"
+
+TikTok:
+
+> What's the one meal only your mom gets right? 🍝
+> #mom #food #family #psychology #fyp
