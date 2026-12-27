@@ -313,3 +313,41 @@ TikTok:
 
 > What's the one meal only your mom gets right? 🍝
 > #mom #food #family #psychology #fyp
+
+## Your Saturdays (27 December 2026)
+
+One new Short, asked for with "we should make one more like the one about time with your family, people like it".
+
+| Video | Title | Link | Published (Danish time) |
+|---|---|---|---|
+| `saturdays` | Your parents only get 940 Saturdays with you 🥺 | not posted yet | two videos are already out on 27 December, so it needs a yes for another day |
+
+Why this idea: the parents video is still our most watched (2,667 views on 26 December). The form is the same: a surprising fact about time, small everyday things, a number that gets smaller, why it feels that way, a warm ending. The story is new. Shorts by others about the same thing do well too: "You Only Get 18 Summers" has 9.5 million views, and "How Many Hours Do We Actually Have With Our Kids?" has 1.4 million, 31 times what that channel normally gets (vidIQ). They talk to the parents. Ours talks to the child.
+
+What Perplexity (through Blotato) said about the first script, and what was done with it:
+
+| Said | Done |
+|---|---|
+| the line with "a third" sounds like math | partly, the bike became your first lost tooth, and you see the lights go out |
+| "only get" sounds as if it stops when you turn 18 | the next line says "until you turn eighteen", and the end says every Saturday after that is a bonus |
+| "two thirds" at the closed door is not exact | kept, "Age 12" is on the screen and 12 of 18 years is two thirds |
+| say that it is a study, not a fact about everybody | yes, "when scientists asked people ... the ones with kids said: faster" |
+| "grown-ups hardly change" is too broad | yes, "maybe because grown-ups look the same, year after year" |
+| title "Why your mom always says it went so fast" | no, our titles that speak to the viewer have done best, and those with "Why" worst |
+
+Description for `saturdays`:
+
+> Cartoons, pancakes or cleaning day? One word is enough 👇
+> From the day you're born until you turn 18, there are about 940 Saturdays. In this video every light is one of them, and every row is one year.
+> In a study from 2021, people with children felt that the last ten years had gone by faster than people of the same age without children did. One idea from the researchers: children change so much, while grown-ups hardly do.
+> It counts for whoever raised you.
+> Sources: 18 years x 365.25 days / 7 = 939 Saturdays, rounded to 940. Wittmann and Mella (2021), Having Children Speeds up the Subjective Passage of Lifetime in Parents, Timing & Time Perception.
+> Voice made with AI.
+> #shorts #family #parents #mom #psychology
+
+First comment to pin: "Cartoons, pancakes or cleaning day? 📺🥞🧹"
+
+TikTok:
+
+> Your parents only get 940 Saturdays with you 🥺 Cartoons, pancakes or cleaning day?
+> #family #parents #mom #childhood #fyp
