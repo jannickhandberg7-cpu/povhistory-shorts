@@ -380,3 +380,30 @@ TikTok:
 
 > This person will know you longer than your mom 🥺 What did you two fight about the most?
 > #siblings #brother #sister #family #fyp
+
+## Your dad's secret way of saying it (28 December 2026)
+
+One new Short, asked for with "make a new video and post it at 14".
+
+| Video | Title | Link | Published (Danish time) |
+|---|---|---|---|
+| `dad_says` | Your dad's secret way of saying "I love you" 🥺 | LINK | planned for 28 December, 14:00 |
+
+Why this idea: family with "your" in the title does best on the channel, and all the parent videos so far were about mom. Everybody can recognise the lines, and the viewer can add their own dad's line in the comments.
+
+Description for `dad_says`:
+
+> What does your dad say instead of "I love you"? 👇
+> "How's the car?" "Got enough gas?" "Text me when you're home."
+> When researchers asked 115 fathers and their grown sons, the fathers said they showed more affection than their sons reported. And brain scans of first-time fathers show that a dad's brain can change after his baby is born.
+> This one is also for the grandpa, stepdad or anyone else who checked your tires.
+> Sources: Floyd and Morman (2005), Fathers' and sons' reports of fathers' affectionate communication. Saxbe and Martínez-García (2024), Cortical volume reductions in men transitioning to first-time fatherhood.
+> Voice made with AI.
+> #shorts #dad #family #father #psychology
+
+First comment to pin: "What does your dad say instead of 'I love you'? 😂"
+
+TikTok:
+
+> Your dad's secret way of saying "I love you" 🥺 What does yours say?
+> #dad #dadsoftiktok #family #father #fyp
