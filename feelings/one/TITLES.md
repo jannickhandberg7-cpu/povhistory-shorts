@@ -387,7 +387,7 @@ One new Short, asked for with "make a new video and post it at 14".
 
 | Video | Title | Link | Published (Danish time) |
 |---|---|---|---|
-| `dad_says` | Your dad's secret way of saying "I love you" 🥺 | LINK | planned for 28 December, 14:00 |
+| `dad_says` | Your dad's secret way of saying "I love you" 🥺 | https://youtu.be/dyzU2YdotUI | 28 December, 14:00 |
 
 Why this idea: family with "your" in the title does best on the channel, and all the parent videos so far were about mom. Everybody can recognise the lines, and the viewer can add their own dad's line in the comments.
 
