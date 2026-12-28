@@ -407,3 +407,30 @@ TikTok:
 
 > Your dad's secret way of saying "I love you" 🥺 What does yours say?
 > #dad #dadsoftiktok #family #father #fyp
+
+## Try NOT to hear your mom (29 December 2026)
+
+One new Short, asked for with "make a video for tomorrow, you decide everything, also when it is posted".
+
+| Video | Title | Link | Published (Danish time) |
+|---|---|---|---|
+| `no_voice` | Try NOT to hear your mom 🥺 | LINK | planned for 29 December, 21:00 |
+
+What is new: 16 seconds instead of 36 to 40, no voice at all, and the viewer finishes the sentences. Most Shorts stop at 1,000 to 1,600 views, and our best guess (without numbers from YouTube Studio) is that too few people stay. This one tests a short video. 21:00 was chosen because "940 Saturdays", posted at 21:46, had the fastest first hours so far. One video is not proof of the best hour.
+
+The song: only the part from 16.03 to 24.00 seconds, played twice, because the singing starts at 24.02 and the video says that it has no voice. `sound.py` puts it on. The file in this repository has no song.
+
+Description for `no_voice`:
+
+> What did your mom always say? Write it below 👇
+> There is no voice in this video. But when you read words that somebody says, the voice areas of your brain can wake up.
+> It counts for whoever raised you.
+> Source: Yao, Belin and Scheepers (2011), Silent Reading of Direct versus Indirect Speech Activates Voice-selective Areas in the Auditory Cortex.
+> #shorts #mom #family #psychology #brainfacts
+
+First comment to pin: "Which one did you hear in her voice? 😂"
+
+TikTok:
+
+> Try NOT to hear your mom 🥺 What did she always say?
+> #mom #momsoftiktok #family #childhood #fyp
