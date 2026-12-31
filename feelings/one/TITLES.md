@@ -414,7 +414,7 @@ One new Short, asked for with "make a video for tomorrow, you decide everything,
 
 | Video | Title | Link | Published (Danish time) |
 |---|---|---|---|
-| `no_voice` | Try NOT to hear your mom 🥺 | LINK | planned for 29 December, 21:00 |
+| `no_voice` | Try NOT to hear your mom 🥺 | https://youtu.be/eTHRmy-RLuY | 29 December, 21:00 |
 
 What is new: 16 seconds instead of 36 to 40, no voice at all, and the viewer finishes the sentences. Most Shorts stop at 1,000 to 1,600 views, and our best guess (without numbers from YouTube Studio) is that too few people stay. This one tests a short video. 21:00 was chosen because "940 Saturdays", posted at 21:46, had the fastest first hours so far. One video is not proof of the best hour.
 
@@ -434,3 +434,5 @@ TikTok:
 
 > Try NOT to hear your mom 🥺 What did she always say?
 > #mom #momsoftiktok #family #childhood #fyp
+
+Result after 38.5 hours (31 December, 11:29): 1,480 views and 5 likes (0.3 %). It did not break the 1,000 to 1,600 ceiling. The views are among our best, but the share of likes is the lowest of the Shorts that were shown to people (others 0.9 to 2.7 %).
