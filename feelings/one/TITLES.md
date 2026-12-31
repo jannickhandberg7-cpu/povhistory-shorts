@@ -26,7 +26,7 @@ Approved by the channel owner. Posted and scheduled through Taisly.
 | yawn | challenge | Try not to yawn before this ends 🥱 |
 | the_look | love | There's a word for that look 👀 |
 
-`moms_cells` was scheduled for 24 Dec 2026, 18:00 Danish time, but was not published: the posting tool (Taisly) allows 8 videos per channel in about a day, and the limit was used up. It still needs a new time. The other three are not posted yet, the channel owner decides when.
+`moms_cells` was scheduled for 24 Dec 2026, 18:00 Danish time, but was not published: the posting tool (Taisly) allows 8 videos per channel in about a day, and the limit was used up. It was published on 31 December 2026 at 12:07 Danish time: https://youtu.be/Xz46ZtiGK1M . The other three are not posted yet, the channel owner decides when.
 
 `highschool_drawn` (new opening, in `../highschool3/`): "Why do you miss a high school you never went to? 🏈", published on Mindworks on 25 Dec 2026, 18:00 Danish time (the third video that day, scheduled before the rule of two).
 
