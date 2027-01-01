@@ -26,7 +26,7 @@ Approved by the channel owner. Posted and scheduled through Taisly.
 | yawn | challenge | Try not to yawn before this ends 🥱 |
 | the_look | love | There's a word for that look 👀 |
 
-`moms_cells` was scheduled for 24 Dec 2026, 18:00 Danish time, but was not published: the posting tool (Taisly) allows 8 videos per channel in about a day, and the limit was used up. It was published on 31 December 2026 at 12:07 Danish time: https://youtu.be/Xz46ZtiGK1M . `wrong_name` was published on 1 January 2027 at 14:48 Danish time with the title "Your grandma just called you the dog's name 🐶": https://youtu.be/hgrpwN3TncU
+`moms_cells` was scheduled for 24 Dec 2026, 18:00 Danish time, but was not published: the posting tool (Taisly) allows 8 videos per channel in about a day, and the limit was used up. It was published on 31 December 2026 at 12:07 Danish time: https://youtu.be/Xz46ZtiGK1M . `wrong_name` was published on 1 January 2027 at 14:48 Danish time with the title "Your grandma just called you the dog's name 🐶": https://youtu.be/hgrpwN3TncU . After 6.3 hours: 1,118 views and 30 likes (2.7 %), about 177 views an hour.
 
 `highschool_drawn` (new opening, in `../highschool3/`): "Why do you miss a high school you never went to? 🏈", published on Mindworks on 25 Dec 2026, 18:00 Danish time (the third video that day, scheduled before the rule of two).
 
@@ -37,7 +37,7 @@ Approved by the channel owner. Posted and scheduled through Taisly.
 | back_seat | You slept best in the back seat 🚗 |
 | first_years | Your parents remember a version of you that you don't 🥺 |
 
-`back_seat` is planned for 1 January 2027 at 21:00 Danish time with the title "You slept best in your parents' back seat 🚗". `first_years` is not posted yet.
+`back_seat` was published on 1 January 2027 at 21:00 Danish time with the title "You slept best in your parents' back seat 🚗": https://youtu.be/SPpKbdgsaEU . `first_years` is not posted yet.
 
 | Video | Title |
 |---|---|
