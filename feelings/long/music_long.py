@@ -32,7 +32,7 @@ def key(m,v):
     return (w+n)*np.minimum(1,t/.009)*np.minimum(1,(d-t)/.4)
 BEAT=60/66;BAR=BEAT*8
 for ci,c in enumerate(T['chapters']):
-    s,e=c['s'],c['e'];P=PROG[c['id']];n=max(1,round((e-s)/BAR));bar=(e-s)/n
+    s,e=c['s'],c['e'];P=PROG.get(c['id']) or list(PROG.values())[(ci*3+2)%len(PROG)];n=max(1,round((e-s)/BAR));bar=(e-s)/n
     for b in range(n):
         ch=P[b%len(P)];t0=s+b*bar;last=b==n-1
         put(pad(ch[0],bar+2.4,b),t0-1.2,.024,0)
