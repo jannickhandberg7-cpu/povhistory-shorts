@@ -447,13 +447,13 @@ Five videos, asked for with "make a video about this and go totally in depth: fi
 | `before_bang` | Try to picture NOTHING 🌌 What came before the Big Bang? | planned | 2 January, 20:30 |
 | `solar_system` | Your school book lied to you about the solar system 🪐 | planned | 3 January, 14:00 |
 | `growing_into` | What is the universe growing into? Your brain hates the answer 🌌 | planned | 3 January, 21:00 |
-| `favorite_color` | What your favorite color REALLY says about you 🎨 | not planned yet | waits for an answer |
+| `favorite_color` | What your favorite color REALLY says about you 🎨 | planned | 3 January, 17:30 |
 
 What is new: bigger questions than the family videos, but still with the viewer in them ("your school book", "your brain", "who does it remind you of?"). The long video goes out first, so the Short can point to it.
 
 Music: the two Big Bang videos have our own music, because "Meant To Be" is only used in videos under a minute. The other three have the song, and the files with the song are not in this repository.
 
-To do by hand in YouTube Studio: put `../long/before_bang/thumbnail.jpg` on the long video, and choose the long video as "related video" on the Big Bang Short.
+To do by hand in YouTube Studio: put `../long/before_bang/thumbnail.jpg` on the long video, and choose the long video as "related video" on the Big Bang Short. The related video is only there for channels with "advanced features" (Settings, Channel, Feature eligibility): https://support.google.com/youtube/answer/14075157 . Links in the text or comments of a Short can't be clicked.
 
 Description for the long video: `../long/before_bang/description.txt`. First comment to pin: "Did it all start, or was something always there? One word: START or ALWAYS 👇"
 
@@ -509,7 +509,7 @@ Description for `favorite_color`:
 
 > What's your color, and who does it remind you of? 👇
 > Blue came first in all ten countries in a survey from 2015. But your color probably doesn't show your personality: researchers tested eleven claims like that, and not one held up. What does seem to matter is what you love in that color.
-> Sources: YouGov (2015), Why is blue the world's favorite color? Jonauskaite et al. (2020), Universal Patterns in Color-Emotion Associations. Jonauskaite et al. (2021), What Does Your Favourite Colour Say About Your Personality? Not Much. Palmer and Schloss (2010), An ecological valence theory of human color preference. Schloss, Poggesi and Palmer (2011), two rival colleges.
+> Sources: YouGov (2015), Why is blue the world's favorite color? Jonauskaite et al. (2020), Universal Patterns in Color-Emotion Associations. Jonauskaite et al. (2021), What Does Your Favourite Colour Say About Your Personality? Not Much. Palmer and Schloss (2010), An ecological valence theory of human color preference. Schloss, Poggesi and Palmer (2011), Effects of university affiliation and "school spirit" on color preferences.
 > Voice made with AI.
 > #shorts #color #psychology #family #brainfacts
 
