@@ -26,7 +26,7 @@ Approved by the channel owner. Posted and scheduled through Taisly.
 | yawn | challenge | Try not to yawn before this ends 🥱 |
 | the_look | love | There's a word for that look 👀 |
 
-`moms_cells` was scheduled for 24 Dec 2026, 18:00 Danish time, but was not published: the posting tool (Taisly) allows 8 videos per channel in about a day, and the limit was used up. It was published on 31 December 2026 at 12:07 Danish time: https://youtu.be/Xz46ZtiGK1M . `wrong_name` was published on 1 January 2027 at 14:48 Danish time with the title "Your grandma just called you the dog's name 🐶": https://youtu.be/hgrpwN3TncU . After 6.3 hours: 1,118 views and 30 likes (2.7 %), about 177 views an hour.
+`moms_cells` was scheduled for 24 Dec 2026, 18:00 Danish time, but was not published: the posting tool (Taisly) allows 8 videos per channel in about a day, and the limit was used up. It was published on 31 December 2026 at 12:07 Danish time: https://youtu.be/Xz46ZtiGK1M . `wrong_name` was published on 1 January 2027 at 14:48 Danish time with the title "Your grandma just called you the dog's name 🐶": https://youtu.be/hgrpwN3TncU . After 6.3 hours: 1,118 views and 30 likes (2.7 %), about 177 views an hour. After 21.5 hours: 1,828 views and 52 likes (2.8 %).
 
 `highschool_drawn` (new opening, in `../highschool3/`): "Why do you miss a high school you never went to? 🏈", published on Mindworks on 25 Dec 2026, 18:00 Danish time (the third video that day, scheduled before the rule of two).
 
@@ -37,7 +37,7 @@ Approved by the channel owner. Posted and scheduled through Taisly.
 | back_seat | You slept best in the back seat 🚗 |
 | first_years | Your parents remember a version of you that you don't 🥺 |
 
-`back_seat` was published on 1 January 2027 at 21:00 Danish time with the title "You slept best in your parents' back seat 🚗": https://youtu.be/SPpKbdgsaEU . `first_years` is not posted yet.
+`back_seat` was published on 1 January 2027 at 21:00 Danish time with the title "You slept best in your parents' back seat 🚗": https://youtu.be/SPpKbdgsaEU . After 15.3 hours: 2,870 views and 82 likes (2.9 %), about 188 views an hour. That is the most of the last 15 videos, and clearly above the 1,000 to 1,600 views where most of them stop. `first_years` is not posted yet.
 
 | Video | Title |
 |---|---|
@@ -436,3 +436,86 @@ TikTok:
 > #mom #momsoftiktok #family #childhood #fyp
 
 Result after 38.5 hours (31 December, 11:29): 1,480 views and 5 likes (0.3 %). It did not break the 1,000 to 1,600 ceiling. The views are among our best, but the share of likes is the lowest of the Shorts that were shown to people (others 0.9 to 2.7 %).
+
+## Big questions: space and color (2 and 3 January 2027)
+
+Five videos, asked for with "make a video about this and go totally in depth: first a Short of at most 3 minutes, but also a really thorough one of 5 to 10 minutes", "how big our solar system is and why it is so hard to understand", "how big the whole universe is and that it keeps growing into nothing" and "what your favorite color says about you". Posting was asked for with "upload them during today and tomorrow". With at most 2 a day that gives four places, so the fifth waits for an answer from the channel owner.
+
+| Video | Title | Link | Time (Danish) |
+|---|---|---|---|
+| `../long/before_bang` | What Was There Before the Big Bang? | planned | 2 January, 13:30 |
+| `before_bang` | Try to picture NOTHING 🌌 What came before the Big Bang? | planned | 2 January, 20:30 |
+| `solar_system` | Your school book lied to you about the solar system 🪐 | planned | 3 January, 14:00 |
+| `growing_into` | What is the universe growing into? Your brain hates the answer 🌌 | planned | 3 January, 21:00 |
+| `favorite_color` | What your favorite color REALLY says about you 🎨 | not planned yet | waits for an answer |
+
+What is new: bigger questions than the family videos, but still with the viewer in them ("your school book", "your brain", "who does it remind you of?"). The long video goes out first, so the Short can point to it.
+
+Music: the two Big Bang videos have our own music, because "Meant To Be" is only used in videos under a minute. The other three have the song, and the files with the song are not in this repository.
+
+To do by hand in YouTube Studio: put `../long/before_bang/thumbnail.jpg` on the long video, and choose the long video as "related video" on the Big Bang Short.
+
+Description for the long video: `../long/before_bang/description.txt`. First comment to pin: "Did it all start, or was something always there? One word: START or ALWAYS 👇"
+
+Description for `before_bang`:
+
+> Did it all start, or was something always there? 👇
+> Nobody knows what came before the Big Bang. Not yet. In this video: why it wasn't a bomb going off in the dark, where our rules stop working, and three ideas from serious scientists.
+> The long version is on the channel: What Was There Before the Big Bang?
+> Sources: NASA, Universe overview. Stephen Hawking, The Beginning of Time. Quanta Magazine (2019), Physicists debate Hawking's idea that the universe had no beginning. Plus Magazine (John D. Barrow), What happened before the Big Bang?
+> Voice made with AI.
+> #shorts #bigbang #universe #space #science
+
+First comment to pin: "START or ALWAYS? 👇"
+
+TikTok:
+
+> Try to picture NOTHING 🌌 What was there before the Big Bang?
+> #bigbang #universe #space #science #fyp
+
+Description for `solar_system`:
+
+> Which planet did you draw first as a kid? 👇
+> Our solar system is mostly nothing. If the Sun were a basketball under one hoop, the Earth would be a sesame seed under the other, and Neptune a pea almost ten minutes down the road.
+> And your brain isn't built for numbers like that. In a study from 2013, about half the people put one million in the wrong place on a line from a thousand to a billion, most of them near the middle.
+> Sources: NASA, Planetary Fact Sheets. NASA, Voyager 1. Landy, Silbert and Goldin (2013), Estimating Large Numbers.
+> Voice made with AI.
+> #shorts #space #solarsystem #science #brain
+
+First comment to pin: "Which planet did you draw first as a kid? 🪐"
+
+TikTok:
+
+> Your school book lied to you about the solar system 🪐
+> #space #solarsystem #planets #science #fyp
+
+Description for `growing_into`:
+
+> Does it end somewhere, or does it just never stop? What do you think? 👇
+> The universe is growing. But as far as we know, it isn't growing into anything. Space itself stretches, like the dough between the raisins in raisin bread. Just without a kitchen around it.
+> How big is it? If the Sun were a basketball in New York, the next star would be a ping-pong ball in Rome. And that's only the closest one.
+> Sources: NASA, Imagine the Universe. Scientific American, Where is the universe expanding to? Astronomy Magazine, How immense is the universe?
+> Voice made with AI.
+> #shorts #universe #space #science #brain
+
+First comment to pin: "Does it end somewhere, or never? 🤯"
+
+TikTok:
+
+> What is the universe growing into? 🤯
+> #universe #space #science #mindblown #fyp
+
+Description for `favorite_color`:
+
+> What's your color, and who does it remind you of? 👇
+> Blue came first in all ten countries in a survey from 2015. But your color probably doesn't show your personality: researchers tested eleven claims like that, and not one held up. What does seem to matter is what you love in that color.
+> Sources: YouGov (2015), Why is blue the world's favorite color? Jonauskaite et al. (2020), Universal Patterns in Color-Emotion Associations. Jonauskaite et al. (2021), What Does Your Favourite Colour Say About Your Personality? Not Much. Palmer and Schloss (2010), An ecological valence theory of human color preference. Schloss, Poggesi and Palmer (2011), two rival colleges.
+> Voice made with AI.
+> #shorts #color #psychology #family #brainfacts
+
+First comment to pin: "What's your color, and who does it remind you of? 🎨"
+
+TikTok:
+
+> What's your favorite color, and who does it remind you of? 🎨
+> #color #psychology #family #memory #fyp

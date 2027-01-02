@@ -30,3 +30,23 @@ How it is made, run from `ten_feelings/`:
 - **Sonder**: the T-shirt study, https://pubmed.ncbi.nlm.nih.gov/10707330. The area behind the ear, https://pubmed.ncbi.nlm.nih.gov/12948738 (how special that area is, is still discussed)
 
 The words opia, kenopsia, anemoia and sonder are from John Koenig, The Dictionary of Obscure Sorrows.
+
+## Before the Big Bang (`before_bang/`, 6:01)
+
+Title: **What Was There Before the Big Bang?** Asked for by the channel owner on 2 January 2027 ("go totally in depth, and make it perfect"), planned for the same day at 13:30 Danish time. The text for YouTube with chapters is in `before_bang/description.txt`, the front picture is `before_bang/thumbnail.jpg`. The Short next to it is `../one/before_bang/`.
+
+It is made in the same way as the ten feelings. `music_long.py` now also works for chapters that have no chords of their own in the list. Ten chapters: try to picture nothing, rewind the universe, not an explosion, the oldest light, the wall, something from nothing, three ideas about before, does everything need a start, why it hurts your brain, so how did it begin.
+
+The rule for this one: what is known is said plainly, and every idea about "before" is called an idea. The answer in the video is "we don't know. Not yet".
+
+### Sources
+
+- **The Big Bang, 13.8 billion years**: https://science.nasa.gov/universe/overview/
+- **The oldest light**, from about 380,000 years after the start: https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_and_the_cosmic_microwave_background . The antenna and the pigeons, 1964: https://www.aps.org/publications/apsnews/200207/history.cfm
+- **The wall**: our two big theories do not work together at the very beginning, https://plus.maths.org/content/what-happened-big-bang and https://en.wikipedia.org/wiki/Planck_units
+- **Plus and minus make zero**, an idea from 1973 (Edward Tryon), not proven: https://en.wikipedia.org/wiki/Zero-energy_universe
+- **No before**: Stephen Hawking, https://www.hawking.org.uk/in-words/lectures/the-beginning-of-time , and the discussion about it, https://www.quantamagazine.org/physicists-debate-hawkings-idea-that-the-universe-had-no-beginning-20190606/
+- **The big bounce**: https://en.wikipedia.org/wiki/Big_Bounce . **The endless chain** (Roger Penrose), which most scientists are not convinced by: https://en.wikipedia.org/wiki/Conformal_cyclic_cosmology . A theorem that says an expanding universe cannot go back forever by itself: https://en.wikipedia.org/wiki/Borde%E2%80%93Guth%E2%80%93Vilenkin_theorem
+- **Hydrogen in your body** (most of the atoms): https://en.wikipedia.org/wiki/Composition_of_the_human_body . Hydrogen from the first minutes: https://imagine.gsfc.nasa.gov/educators/lessons/xray_spectra/background-elements.html and https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis
+
+The voice is the same AI voice as in the other videos. Hawking and Penrose are only mentioned: no voice or face of a real person is copied. All drawings and the music are our own.

@@ -2,12 +2,13 @@
 
 Shorts (39 to 46 seconds) that each explain one thing. First batch, five feelings: kenopsia, opia, jamais vu, staircase wit, exulansis.
 Second batch, four different kinds to see what works: `moms_cells` (surprising fact), `wrong_name` (funny), `yawn` (challenge), `the_look` (love).
+January 2027, big questions: `before_bang` (what was there before the Big Bang, 1:18, the Short next to the long video in `../long/before_bang/`), `solar_system`, `growing_into` (the universe) and `favorite_color`.
 They replace the list video in `../names/`, which was too short to explain anything properly.
 
 Build one: in its folder run `python3 ../voice.py 7`, `python3 ../trim.py`, `python3 ../timeline.py`,
 `node ../../shared/render.js full <frames folder>`, `python3 ../mix.py <frames folder> ../../../<name>`.
 An optional `pauses.json` in a video folder makes the pause after a line longer.
-`quiet.js` holds the shared drawing code, `<name>/scenes.js` the scenes.
+`quiet.js` holds the shared drawing code, `<name>/scenes.js` the scenes. `cosmos.js` adds the shared space drawings (stars, galaxies, the net of space).
 
 - All pictures and movement are drawn in code. No AI pictures.
 - The voice is an ElevenLabs AI voice. Font: Montserrat, SIL Open Font License 1.1.
@@ -184,3 +185,29 @@ How it was made: still pictures and clips with Higgsfield (seedream_5_5 and magi
 **no_voice** (try not to hear your mom: no voice, the viewer finishes her sentences)
 - "Your brain played hers": silent reading of what somebody says gives more activity in the voice-selective areas of the auditory cortex than reading about it (Yao, Belin and Scheepers 2011, abstract read): https://doi.org/10.1162/jocn_a_00022 . The study did not test moms' voices, and not everybody hears a voice when they read. The five words are a playful claim, so the description says "can".
 - The four sentences are common things parents say, not from a study.
+
+**before_bang** (what was there before everything?)
+- The sources are the same as for the long video, see `../long/README.md`. Every idea about "before" is told as an idea: nobody knows, and the voice says so.
+- "Almost fourteen billion years ago": 13.8 billion (NASA, page read): https://science.nasa.gov/universe/overview/
+- This one is longer than a minute, so it has our own music and not "Meant To Be".
+
+**solar_system** (the school book picture is lying to you)
+- The scale is our own calculation from NASA's numbers (pages read): https://nssdc.gsfc.nasa.gov/planetary/factsheet/ and https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html . With the Sun as a basketball of 24 cm, the Earth is 2.2 mm (a sesame seed is about 3 mm: https://en.wikipedia.org/wiki/Sesame ) and lies 26 m away, close to the distance between the two hoops. Neptune is 8.5 mm and 771 m away, 9 minutes on foot at 5 km/h.
+- Voyager 1, launched in 1977, is about 173 times as far from the Sun as the Earth is (NASA, page read, January 2027): https://science.nasa.gov/mission/voyager/voyager-1/ . That is 4.4 km on this map, 53 minutes on foot, so "not even an hour's walk".
+- "Many people point to the middle": about half of the people in the study put one million in the right place on a line from a thousand to a billion, and nearly everybody else put it about halfway (Landy, Silbert and Goldin 2013): https://eric.ed.gov/?id=EJ1014519 and one of the authors about it: https://nautil.us/how-to-understand-extreme-numbers-236443 . That this is why the solar system does not feel big is our own link, so the voice says "can sound like".
+- "This picture is lying": drawings of the planets side by side never show the real distances. Ours does not show a real school book.
+
+**growing_into** (what is the universe growing into?)
+- The Sun as a basketball in New York, the next star in Rome: Proxima Centauri is 4.25 light-years away (NASA, only seen in the search result): https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html . On our scale that is about 6,900 km, and New York to Rome is 6,890 km. The star is about 15 % as wide as the Sun, so 3.7 cm, a ping-pong ball.
+- "Billions of stars, billions of galaxies" (NASA, page read): https://imagine.gsfc.nasa.gov/features/cosmic/milkyway_info.html . "It may never end": nobody knows if it is endless (pages read): https://www.astronomy.com/science/how-immense-is-the-universe/ and https://www.popsci.com/science/is-the-universe-infinite/
+- The raisin bread, and that the universe is not growing into anything (pages read): https://imagine.gsfc.nasa.gov/features/yba/M31_velocity/hubble_law/hubble_meaning.html and https://www.scientificamerican.com/article/where-is-the-universe-exp/ . The voice says "as far as we know".
+- "That's what hurts your brain" is our own thought, not from a study.
+- The coastlines on the globe are from Natural Earth (public domain), through the npm package world-atlas 2.0.2.
+
+**favorite_color** (what your favorite color really says about you)
+- Blue first in all ten countries, on four continents, with 23 to 33 % of the answers (YouGov 2015, page read): https://yougov.com/en-us/articles/12335-why-blue-worlds-favorite-color . The countries are not named in the video.
+- Red with love and anger, yellow with joy, black with sadness: 4,598 people from 30 nations chose feelings for color words (Jonauskaite et al. 2020): https://doi.org/10.1177/0956797620948810 . It is what people connect with a color, not what the color does to them.
+- "Eleven of those claims, and not one held up": researchers collected claims from six popular websites, found 11 that could be tested, and could not confirm a single one with 323 people (Jonauskaite et al. 2021, abstract read): https://doi.org/10.5964/ps.6297 . The five words on the phone (calm, bold, happy, kind, creative) are our own examples of such claims.
+- "We tend to like the colors of the things we love" (Palmer and Schloss 2010, abstract read): https://pubmed.ncbi.nlm.nih.gov/20421475/ . It is about the average of many people, so the voice says "maybe" and "tend to".
+- The two rival colleges are Berkeley and Stanford (Schloss, Poggesi and Palmer 2011, page read): https://pmc.ncbi.nlm.nih.gov/articles/PMC3098359 . They are not named, and the flags and scarves are our own.
+- The sky, the bike and grandma's kitchen are our own examples. "It may be a memory" is our own reading of the studies.
