@@ -33,7 +33,7 @@ The words opia, kenopsia, anemoia and sonder are from John Koenig, The Dictionar
 
 ## Before the Big Bang (`before_bang/`, 6:01)
 
-Title: **What Was There Before the Big Bang?** Asked for by the channel owner on 2 January 2027 ("go totally in depth, and make it perfect"), planned for the same day at 13:30 Danish time. The text for YouTube with chapters is in `before_bang/description.txt`, the front picture is `before_bang/thumbnail.jpg`. The Short next to it is `../one/before_bang/`.
+Title: **What Was There Before the Big Bang?** Asked for by the channel owner on 2 January 2027 ("go totally in depth, and make it perfect"), published the same day at 13:30 Danish time: https://youtu.be/TnoaDkpk7xk . The text for YouTube with chapters is in `before_bang/description.txt`, the front picture is `before_bang/thumbnail.jpg`. The Short next to it is `../one/before_bang/`.
 
 It is made in the same way as the ten feelings. `music_long.py` now also works for chapters that have no chords of their own in the list. Ten chapters: try to picture nothing, rewind the universe, not an explosion, the oldest light, the wall, something from nothing, three ideas about before, does everything need a start, why it hurts your brain, so how did it begin.
 

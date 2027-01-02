@@ -443,7 +443,7 @@ Five videos, asked for with "make a video about this and go totally in depth: fi
 
 | Video | Title | Link | Time (Danish) |
 |---|---|---|---|
-| `../long/before_bang` | What Was There Before the Big Bang? | planned | 2 January, 13:30 |
+| `../long/before_bang` | What Was There Before the Big Bang? | https://youtu.be/TnoaDkpk7xk | 2 January, 13:30 |
 | `before_bang` | Try to picture NOTHING 🌌 What came before the Big Bang? | planned | 2 January, 20:30 |
 | `solar_system` | Your school book lied to you about the solar system 🪐 | planned | 3 January, 14:00 |
 | `growing_into` | What is the universe growing into? Your brain hates the answer 🌌 | planned | 3 January, 21:00 |
